@@ -62,32 +62,34 @@ export default async function FamiliesPage({
     <>
       <AppHeader>{t.navigation('families')}</AppHeader>
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {families.map(family => (
-          <li key={family.id}>
-            <Link href={`/${locale}/families/${family.id}`}>
-              <div className="flex cursor-pointer items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <Avatar
-                    size="lg"
-                    className="mx-auto mb-2"
-                  >
-                    <AvatarImage
-                      src={family.avatar}
-                      alt={`Avatar of ${family.id}`}
-                    />
-                    <AvatarFallback>{family.name[locale][0].toUpperCase()}</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="text-sm font-medium whitespace-nowrap">{family.name[locale]}</p>
-                    <p className="text-sm font-medium whitespace-nowrap text-gray-400">
-                      {balance.get(family.id) || '🎃'}
-                    </p>
+        {families
+          .filter(family => family.id !== 'chernys')
+          .map(family => (
+            <li key={family.id}>
+              <Link href={`/${locale}/families/${family.id}`}>
+                <div className="flex cursor-pointer items-center justify-between">
+                  <div className="flex items-center gap-2">
+                    <Avatar
+                      size="lg"
+                      className="mx-auto mb-2"
+                    >
+                      <AvatarImage
+                        src={family.avatar}
+                        alt={`Avatar of ${family.id}`}
+                      />
+                      <AvatarFallback>{family.name[locale][0].toUpperCase()}</AvatarFallback>
+                    </Avatar>
+                    <div>
+                      <p className="text-sm font-medium whitespace-nowrap">{family.name[locale]}</p>
+                      <p className="text-sm font-medium whitespace-nowrap text-gray-400">
+                        {balance.get(family.id) || '🎃'}
+                      </p>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </Link>
-          </li>
-        ))}
+              </Link>
+            </li>
+          ))}
       </ul>
     </>
   )
