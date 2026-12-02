@@ -100,8 +100,30 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 const entries: Entry[] = [
   {
     type: 'transfers',
+    date: '2026-12-02T10:45',
+    value: 10_000,
+    name: 'Анастасия М.',
+    family: 'marshevs',
+    source: {
+      bank: 'alfabank',
+      name: 'Анастасия М.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-02T10:45:00',
+    value: +5_000,
+    name: 'Тхи Шанг Л.',
+    family: 'trans',
+    source: {
+      bank: 'alfabank',
+      name: 'Тхи Шанг Л.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2026-12-02T10:05',
-    value: 10000,
+    value: 10_000,
     name: 'Светлана Е.',
     family: 'eremeevs',
     source: {
@@ -455,6 +477,20 @@ const entries: Entry[] = [
       'mila.legoshina',
       'meera.yuzhakova',
     ],
+  },
+  {
+    // Перевел за подарок на день Воспитателя,
+    // который она оплачивала из своих
+    // 11k - 6k
+    type: 'transfers',
+    date: '2026-09-28T16:04:00',
+    value: +6_000,
+    name: 'Светлана Е.',
+    family: 'eremeevs',
+    source: {
+      bank: 'sbornitsa',
+      name: 'Светлана Е',
+    },
   },
   {
     type: 'gifts',
