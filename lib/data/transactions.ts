@@ -98,7 +98,7 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 }
 
 const entries: Entry[] = [
-  //
+  // Привет! На продукты для праздника гномика потратила 961 рубль. Можно мне не переводить, а добавить на мой баланс
   {
     type: 'gifts',
     date: '2026-12-10T16:42',
@@ -142,6 +142,44 @@ const entries: Entry[] = [
       'mila.legoshina',
       // 'meera.yuzhakova',
       'boris.gurskiy',
+    ],
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-09T10:00',
+    description: 'За продукты детям на день гномиков',
+    value: 961,
+    name: 'Наталия Новицкая',
+    family: 'novitskys',
+    source: {
+      bank: 'sbornitsa',
+      name: 'Наталья Н.',
+    },
+  },
+  {
+    type: 'gifts',
+    date: '2026-12-09T10:00',
+    name: 'День гномиков',
+    description: 'Продукты детям на день гномиков',
+    value: -961,
+    kids: [
+      'vera.eremeeva',
+      'ivan.eremeev',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'anna.novitskaya',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      // 'meera.yuzhakova',
+      'grisha.tumanyan',
+      'levon.tumanyan',
+      'agata.gerber',
+      'platon.gerber',
+      'boris.gurskiy',
+      'kristina.kachalova',
     ],
   },
   {
