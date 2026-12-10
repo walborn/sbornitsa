@@ -27,6 +27,7 @@ export type {
   Fadeevs,
   Gerbers,
   Gurskys,
+  Kachalovs,
   Kirillovs,
   Legoshins,
   Leonenkos,

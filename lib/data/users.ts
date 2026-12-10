@@ -100,6 +100,15 @@ export const users: User[] = [
     },
   },
   {
+    id: 'natalia.kachalova',
+    name: 'Наталия Качалова',
+    family: 'kachalovs',
+    avatar: '/users/natalia.kachalova.webp',
+    birthdate: new Date(1111, 10, 11),
+    role: 'user',
+    tags: new Set(['parents', 'mothers']),
+  },
+  {
     id: 'ornella.zubkova',
     name: 'Орнелла Зубкова',
     family: 'yuzhakovs',
@@ -505,6 +514,15 @@ const children: User[] = [
     birthdate: new Date(1900, 0, 1),
     role: 'user',
     tags: new Set(['children', 'sons']),
+  },
+  {
+    id: 'kristina.kachalova',
+    name: 'Кристина Качалова',
+    family: 'kachalovs',
+    avatar: '/users/kristina.kachalova.webp',
+    birthdate: new Date(1111, 10, 11),
+    role: 'user',
+    tags: new Set(['children', 'daughters']),
   },
 ]
 

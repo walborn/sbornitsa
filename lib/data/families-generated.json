@@ -206,5 +206,17 @@
     "password": "193649d45ddec21cf9000794f74c0bb4b145123b14ae43d58a0cc2b88d81e30d",
     "avatar": "/families/gurskys.webp",
     "value": 0
+  },
+  {
+    "id": "kachalovs",
+    "name": {
+      "ru": "Качаловы",
+      "en": "Kachalovs"
+    },
+    "mother": "natalia.kachalova",
+    "children": ["kristina.kachalova"],
+    "password": "c747fbef9e5c01d664dc873e5d062ba68b4eeae4a74ca1a1ed8e5c9f6342c19a",
+    "avatar": "/families/kachalovs.webp",
+    "value": 0
   }
 ]

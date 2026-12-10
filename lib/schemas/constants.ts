@@ -22,6 +22,7 @@ export const USER_IDS = [
   'sang.kim',
   'jenya.tumanyan',
   'elena.gurskaya',
+  'natalia.kachalova',
   // Fathers
   'denis.petrov',
   'gennady.fadeev',
@@ -57,6 +58,7 @@ export const USER_IDS = [
   'levon.tumanyan',
   'grisha.tumanyan',
   'boris.gurskiy',
+  'kristina.kachalova',
 ] as const
 
 export const USER_ROLES = ['user', 'manager', 'admin'] as const
@@ -90,6 +92,7 @@ export const FAMILY_IDS = [
   'yuzhakovs',
   'leonenkos',
   'gurskys',
+  'kachalovs',
 ] as const
 
 // users by families
@@ -122,6 +125,7 @@ export type Kirillovs = Extract<UserId, 'olga.kirillova' | 'emma.kirillova'>[]
 export type Usarovs = Extract<UserId, 'maria.usarova' | 'emil.usarov'>[]
 export type Leonenkos = Extract<UserId, 'polina.leonenko' | 'aellita.leonenko'>[]
 export type Gurskys = Extract<UserId, 'elena.gurskaya' | 'boris.gurskiy'>[]
+export type Kachalovs = Extract<UserId, 'natalia.kachalova' | 'kristina.kachalova'>[]
 
 // transactions
 export const TRANSACTIONS_CATEGORY_IDS = [
