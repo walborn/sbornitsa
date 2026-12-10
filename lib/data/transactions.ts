@@ -98,6 +98,79 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 }
 
 const entries: Entry[] = [
+  //
+  {
+    type: 'gifts',
+    date: '2026-12-10T16:42',
+    name: 'День гномиков',
+    description: 'Подарки детям на день гномиков',
+    value: -15464,
+    // Вера Ваня Аврора Аэлита Игорь Миша Аня Эмма Бин Мила Мира
+    // Гриша Лева Агата Платон Боря
+    // Кристина
+    kids: [
+      'vera.eremeeva',
+      'ivan.eremeev',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'anna.novitskaya',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      'meera.yuzhakova',
+      'grisha.tumanyan',
+      'levon.tumanyan',
+      'agata.gerber',
+      'platon.gerber',
+      'boris.gurskiy',
+      'kristina.kachalova',
+    ],
+  },
+  {
+    type: 'english',
+    date: '2026-12-10',
+    kids: [
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      // 'meera.yuzhakova',
+      'boris.gurskiy',
+    ],
+  },
+  {
+    type: 'english',
+    date: '2026-12-08',
+    kids: [
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      'meera.yuzhakova',
+      'boris.gurskiy',
+    ],
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-03T15:18',
+    value: 5_000,
+    name: 'Наталия Качалова',
+    family: 'kachalovs',
+    source: {
+      bank: 'sber',
+      name: 'Наталья К.',
+    },
+  },
   {
     type: 'transfers',
     date: '2026-12-02T10:45',
