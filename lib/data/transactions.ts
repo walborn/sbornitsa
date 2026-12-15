@@ -98,6 +98,49 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 }
 
 const entries: Entry[] = [
+  {
+    type: 'english',
+    date: '2026-12-15',
+    kids: [
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      'meera.yuzhakova',
+      'boris.gurskiy',
+    ],
+  },
+  // Привет. Распредели, пожалуйста, между всеми всеми 3000 рублей (17 детей включая Платона и Левона). Вероника разное покупала для занятий и конструктор детям
+  {
+    type: 'supermarkets',
+    date: '2026-12-14T10:00:00',
+    value: -3000,
+    name: 'Канцелярия и конструктор',
+    description: 'Вероника разное покупала для занятий и конструктор детям',
+    kids: [
+      'vera.eremeeva',
+      'ivan.eremeev',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'anna.novitskaya',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      'meera.yuzhakova',
+      'grisha.tumanyan',
+      'levon.tumanyan',
+      'agata.gerber',
+      'platon.gerber',
+      'boris.gurskiy',
+      'kristina.kachalova',
+    ],
+  },
   // Привет! На продукты для праздника гномика потратила 961 рубль. Можно мне не переводить, а добавить на мой баланс
   {
     type: 'gifts',
@@ -207,6 +250,17 @@ const entries: Entry[] = [
     source: {
       bank: 'sber',
       name: 'Наталья К.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-02T22:34',
+    value: +4500,
+    name: 'Мария Легошина',
+    family: 'legoshins',
+    source: {
+      bank: 'tbank',
+      name: 'Дмитрий Л.',
     },
   },
   {
