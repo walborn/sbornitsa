@@ -4,6 +4,19 @@ exports[`транзакции и доли семей 1`] = `
 [
   {
     "category": "transfers",
+    "date": "2026-12-15T20:40:00.000Z",
+    "description": "Наличные у Вероники в садике",
+    "kids": undefined,
+    "name": "Начальный остаток",
+    "shares": {},
+    "source": undefined,
+    "target": undefined,
+    "teacher": undefined,
+    "value": 49000,
+    "weights": {},
+  },
+  {
+    "category": "transfers",
     "date": "2026-12-15T17:30:00.000Z",
     "description": "Пополнение кошелька: fadeevs",
     "kids": undefined,
@@ -9597,3 +9610,5 @@ exports[`балансы семей 1`] = `
   "yuzhakovs": -36880,
 }
 `;
+
+exports[`кубышка 1`] = `49000`;
