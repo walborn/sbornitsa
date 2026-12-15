@@ -4,6 +4,7 @@
     "transactions": "Transactions",
     "users": "Users",
     "families": "Families",
+    "stash": "Stash",
     "events": "Events"
   },
   "shared": {
@@ -51,6 +52,11 @@
     "families": {
       "title": "Families",
       "description": "My Families"
+    },
+    "stash": {
+      "description": "Sbornitsa cash",
+      "in": "stash topped up",
+      "out": "taken from stash"
     }
   }
 }

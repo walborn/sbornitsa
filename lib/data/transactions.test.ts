@@ -1,6 +1,6 @@
 import { expect, test } from 'bun:test'
 
-import { familyTransactions, transactions } from './transactions'
+import { familyTransactions, stashTransactions, transactions } from './transactions'
 
 // Фиксируем, во что превращаются исходные данные транзакций:
 // любое изменение сумм, дат, долей семей или текстов уронит снапшот.
@@ -35,4 +35,8 @@ test('балансы семей', () => {
   }
 
   expect(balances).toMatchSnapshot()
+})
+
+test('кубышка', () => {
+  expect(stashTransactions.reduce((sum, { value }) => sum + value, 0)).toMatchSnapshot()
 })

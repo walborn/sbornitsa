@@ -29,6 +29,7 @@ type Entry = {
   date: string // '2026-10-08' (занятие в 11:00) или '2026-10-08T17:42:28', время московское
   target?: Transaction['target']
   source?: Transaction['source']
+  stash?: true // наличные положили в кубышку или потратили из неё
 } & (
   | ({ type: 'english'; value?: number } & Shares)
   | ({
@@ -41,6 +42,15 @@ type Entry = {
   | ({ type: 'gifts'; name: string; description: string; value?: number } & Shares)
   | ({ type: 'supermarkets' | 'events'; name: string; description: string; value: number } & Shares)
   | { type: 'transfers'; name: string; value: number; family: Family['id']; description?: string }
+  // сняли с карты и положили в кубышку: балансы семей не меняются
+  | {
+      type: 'transfers'
+      name: string
+      value: number
+      description: string
+      family?: undefined
+      stash: true
+    }
 )
 
 const lessons = {
@@ -87,6 +97,7 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
       return { value, ...entry, families }
     }
     case 'transfers':
+      if (!entry.family) return { ...entry, families: {} }
       return {
         description: `Пополнение кошелька: ${entry.family}`,
         ...entry,
@@ -98,6 +109,14 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 }
 
 const entries: Entry[] = [
+  {
+    type: 'transfers',
+    date: '2026-12-15T23:40',
+    value: 49_000,
+    name: 'Начальный остаток',
+    description: 'Наличные у Вероники в садике',
+    stash: true,
+  },
   {
     type: 'transfers',
     date: '2026-12-15T20:30',
@@ -4290,6 +4309,10 @@ export const transactions: Transaction[] = entries.map(entry => {
     source: transaction.source,
   }
 })
+
+// Кубышка — наличные сборницы у Вероники в садике. Это те же общие деньги, только не на карте:
+// взнос или трата наличными меняют и кубышку, и балансы семей, а снятие с карты — только кубышку.
+export const stashTransactions = transactions.filter((_, index) => entries[index].stash)
 
 export const familyTransactions: FamilyTransaction[] = []
 
