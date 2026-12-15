@@ -3,6 +3,46 @@
 exports[`транзакции и доли семей 1`] = `
 [
   {
+    "category": "transfers",
+    "date": "2026-12-15T17:30:00.000Z",
+    "description": "Пополнение кошелька: fadeevs",
+    "kids": undefined,
+    "name": "Надежда Ф.",
+    "shares": {
+      "fadeevs": 5000,
+    },
+    "source": {
+      "bank": "cash",
+      "name": "Надежда Ф.",
+    },
+    "target": undefined,
+    "teacher": undefined,
+    "value": 5000,
+    "weights": {
+      "fadeevs": 1,
+    },
+  },
+  {
+    "category": "transfers",
+    "date": "2026-12-15T17:30:00.000Z",
+    "description": "Пополнение кошелька: kirillovs",
+    "kids": undefined,
+    "name": "Ольга К.",
+    "shares": {
+      "kirillovs": 5000,
+    },
+    "source": {
+      "bank": "cash",
+      "name": "Ольга К.",
+    },
+    "target": undefined,
+    "teacher": undefined,
+    "value": 5000,
+    "weights": {
+      "kirillovs": 1,
+    },
+  },
+  {
     "category": "english",
     "date": "2026-12-15T08:00:00.000Z",
     "description": "Оплата занятий по английскому",
@@ -9539,11 +9579,11 @@ exports[`балансы семей 1`] = `
 {
   "chernys": -1189,
   "eremeevs": 8258,
-  "fadeevs": -3046,
+  "fadeevs": 1954,
   "gerbers": 1829,
   "gurskys": 5470,
   "kachalovs": 3700,
-  "kirillovs": -2767,
+  "kirillovs": 2233,
   "legoshins": -665,
   "leonenkos": -8212,
   "marshevs": -50,
