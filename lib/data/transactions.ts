@@ -99,6 +99,28 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 
 const entries: Entry[] = [
   {
+    type: 'transfers',
+    date: '2026-12-15T20:30',
+    value: 5_000,
+    name: 'Надежда Ф.',
+    family: 'fadeevs',
+    source: {
+      bank: 'cash',
+      name: 'Надежда Ф.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-15T20:30',
+    value: 5_000,
+    name: 'Ольга К.',
+    family: 'kirillovs',
+    source: {
+      bank: 'cash',
+      name: 'Ольга К.',
+    },
+  },
+  {
     type: 'english',
     date: '2026-12-15',
     kids: [
