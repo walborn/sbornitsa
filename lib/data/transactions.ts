@@ -833,6 +833,25 @@ const entries: Entry[] = [
       'meera.yuzhakova',
     ],
   },
+  {
+    type: 'english',
+    date: '2026-06-17',
+    kids: [
+      // chernys: left the group
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'agata.gerber',
+      'mila.legoshina',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'varya.petrova',
+      'kirill.skvortsov',
+      // 'emil.usarov', // выпустился
+      'meera.yuzhakova',
+    ],
+  },
   // Верни мне пожалуйста 5000 рублей, я дарила Наташе сегодня от всех подарок. И распредели эту сумму на всех ребят кроме Эммы Сашиной. Без Феди, без Ани Новицкой и без Платона. Без школьников минус Эмма. На Еремеевых - с коэффициентом.
   {
     type: 'gifts',
@@ -854,25 +873,6 @@ const entries: Entry[] = [
       'varya.petrova',
       'kirill.skvortsov', // Без Феди
       'emil.usarov',
-      'meera.yuzhakova',
-    ],
-  },
-  {
-    type: 'english',
-    date: '2026-06-17',
-    kids: [
-      // chernys: left the group
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'agata.gerber',
-      'mila.legoshina',
-      'aellita.leonenko',
-      'igor.marshev',
-      'misha.novitskiy',
-      'varya.petrova',
-      'kirill.skvortsov',
-      // 'emil.usarov', // выпустился
       'meera.yuzhakova',
     ],
   },
@@ -910,40 +910,6 @@ const entries: Entry[] = [
     },
   },
   {
-    type: 'transfers',
-    date: '2026-06-10T09:12:07',
-    value: -12000,
-    name: 'Возврат за выпускной',
-    family: 'gerbers',
-    source: {
-      bank: 'tbank',
-      name: 'Yuzhakov B.',
-    },
-  },
-  {
-    type: 'transfers',
-    date: '2026-06-10T09:13',
-    value: 1500,
-    name: 'Перевод на карту',
-    family: 'petrovs',
-    source: {
-      bank: 'tbank',
-      name: 'Денис П.',
-    },
-  },
-
-  {
-    type: 'transfers',
-    date: '2026-06-09T23:32',
-    value: 5000,
-    name: 'Перевод на карту',
-    family: 'skvortsovs',
-    source: {
-      bank: 'tbank',
-      name: 'Ольга С.',
-    },
-  },
-  {
     type: 'english',
     date: '2026-06-10',
     kids: [
@@ -961,6 +927,39 @@ const entries: Entry[] = [
       // 'emil.usarov', // выпустился
       'meera.yuzhakova',
     ],
+  },
+  {
+    type: 'transfers',
+    date: '2026-06-10T09:13',
+    value: 1500,
+    name: 'Перевод на карту',
+    family: 'petrovs',
+    source: {
+      bank: 'tbank',
+      name: 'Денис П.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-06-10T09:12:07',
+    value: -12000,
+    name: 'Возврат за выпускной',
+    family: 'gerbers',
+    source: {
+      bank: 'tbank',
+      name: 'Yuzhakov B.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-06-09T23:32',
+    value: 5000,
+    name: 'Перевод на карту',
+    family: 'skvortsovs',
+    source: {
+      bank: 'tbank',
+      name: 'Ольга С.',
+    },
   },
   {
     type: 'transfers',
@@ -1047,6 +1046,56 @@ const entries: Entry[] = [
       name: 'Светлана Е.',
     },
   },
+  {
+    type: 'transfers',
+    date: '2026-06-03T15:40',
+    value: 7144,
+    description: 'Подарки брелоки 3774, Костюм лягушки 2672, Фартук и кокошник 698',
+    name: 'Светлана Еремеева',
+    family: 'eremeevs',
+    source: {
+      bank: 'inner',
+      name: 'Eremeeva S.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-06-03T15:40',
+    value: 6191,
+    description: 'Флажки: 190*5=950, Посуда: 783, Земля: 100, Хлеб, сыр, колбаса, напитки: 4358',
+    name: 'Новицкая Наталья',
+    family: 'novitskys',
+    source: {
+      bank: 'inner',
+      name: 'Novitskaya N.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-06-03T15:40',
+    value: 2523,
+    description:
+      'Фетр для костюма черепахи 729, Лианы для костюма кикиморы 492, Костюм царя батюшка 1302 (оставили Веронике)',
+    name: 'Надежда Ф.',
+    family: 'fadeevs',
+    source: {
+      bank: 'inner',
+      name: 'Fadeeva N.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-06-03T15:40',
+    value: 32500, // 13000 + 1500 + 7000 + 5000 + 3000 + 3000,
+    description:
+      'Фрукты овощи на рынке 13000, Веронике 7000 на карту, Букет 5000, Наташа сертификат 3000, Костюм Буратино 3000',
+    name: 'Софья Гербер',
+    family: 'gerbers',
+    source: {
+      bank: 'inner',
+      name: 'Светлана Е.',
+    },
+  },
 
   // При делении расходов учитываем только детей (второй ребёнок старше 3 с коэффициентом 0.5).
   // Старшие дети, участвовавшие в организации тоже не учитываются (приравниваются к помогающим родителям)
@@ -1106,18 +1155,6 @@ const entries: Entry[] = [
     ],
   },
   {
-    type: 'transfers',
-    date: '2026-06-03T15:40',
-    value: 7144,
-    description: 'Подарки брелоки 3774, Костюм лягушки 2672, Фартук и кокошник 698',
-    name: 'Светлана Еремеева',
-    family: 'eremeevs',
-    source: {
-      bank: 'inner',
-      name: 'Eremeeva S.',
-    },
-  },
-  {
     type: 'supermarkets',
     date: '2026-06-03T12:00',
     value: -6191,
@@ -1142,18 +1179,6 @@ const entries: Entry[] = [
       'emil.usarov',
       // yuzhakovs: meera.yuzhakova болела
     ],
-  },
-  {
-    type: 'transfers',
-    date: '2026-06-03T15:40',
-    value: 6191,
-    description: 'Флажки: 190*5=950, Посуда: 783, Земля: 100, Хлеб, сыр, колбаса, напитки: 4358',
-    name: 'Новицкая Наталья',
-    family: 'novitskys',
-    source: {
-      bank: 'inner',
-      name: 'Novitskaya N.',
-    },
   },
 
   {
@@ -1186,19 +1211,6 @@ const entries: Entry[] = [
     ],
   },
   {
-    type: 'transfers',
-    date: '2026-06-03T15:40',
-    value: 2523,
-    description:
-      'Фетр для костюма черепахи 729, Лианы для костюма кикиморы 492, Костюм царя батюшка 1302 (оставили Веронике)',
-    name: 'Надежда Ф.',
-    family: 'fadeevs',
-    source: {
-      bank: 'inner',
-      name: 'Fadeeva N.',
-    },
-  },
-  {
     // TODO: Перевести Веронике на sber или наличкой
     type: 'supermarkets',
     date: '2026-06-03T12:00',
@@ -1223,19 +1235,6 @@ const entries: Entry[] = [
       'emil.usarov',
       // yuzhakovs: meera.yuzhakova болела
     ],
-  },
-  {
-    type: 'transfers',
-    date: '2026-06-03T15:40',
-    value: 32500, // 13000 + 1500 + 7000 + 5000 + 3000 + 3000,
-    description:
-      'Фрукты овощи на рынке 13000, Веронике 7000 на карту, Букет 5000, Наташа сертификат 3000, Костюм Буратино 3000',
-    name: 'Софья Гербер',
-    family: 'gerbers',
-    source: {
-      bank: 'inner',
-      name: 'Светлана Е.',
-    },
   },
   {
     type: 'supermarkets',
@@ -1285,25 +1284,6 @@ const entries: Entry[] = [
       'fedya.skvortsov',
       'emil.usarov',
       // yuzhakovs: meera.yuzhakova болела
-    ],
-  },
-  {
-    type: 'english',
-    date: '2026-06-03',
-    kids: [
-      // chernys: left the group
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'agata.gerber',
-      'mila.legoshina',
-      'aellita.leonenko',
-      'igor.marshev',
-      'misha.novitskiy',
-      'varya.petrova',
-      'kirill.skvortsov',
-      // 'emil.usarov', // выпустился
-      'meera.yuzhakova',
     ],
   },
   {
@@ -1364,6 +1344,25 @@ const entries: Entry[] = [
     ],
     name: 'Музей',
     description: 'Поход в музей (сопутствующие расходы)',
+  },
+  {
+    type: 'english',
+    date: '2026-06-03',
+    kids: [
+      // chernys: left the group
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'agata.gerber',
+      'mila.legoshina',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'varya.petrova',
+      'kirill.skvortsov',
+      // 'emil.usarov', // выпустился
+      'meera.yuzhakova',
+    ],
   },
   {
     type: 'english',
@@ -1707,25 +1706,6 @@ const entries: Entry[] = [
     ],
   },
   {
-    type: 'english',
-    date: '2026-04-10',
-    kids: [
-      // chernys: left the group
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'agata.gerber',
-      'mila.legoshina',
-      'aellita.leonenko',
-      'igor.marshev',
-      'misha.novitskiy',
-      'varya.petrova',
-      'kirill.skvortsov',
-      'emil.usarov',
-      'meera.yuzhakova',
-    ],
-  },
-  {
     // Борис, привет, я заказала продукты для детей, вышло 3600, можешь пжл перекинуть мне на Сбер 89250481986
     // Мира
     // Агата
@@ -1761,6 +1741,25 @@ const entries: Entry[] = [
       bank: 'Sber',
       name: 'Софья Гербер',
     },
+  },
+  {
+    type: 'english',
+    date: '2026-04-10',
+    kids: [
+      // chernys: left the group
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'agata.gerber',
+      'mila.legoshina',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'varya.petrova',
+      'kirill.skvortsov',
+      'emil.usarov',
+      'meera.yuzhakova',
+    ],
   },
   {
     type: 'english',
@@ -1986,23 +1985,6 @@ const entries: Entry[] = [
       'meera.yuzhakova',
     ],
   },
-  // Ты мне должен перевести 6110 (10094 - 3984)
-  // Переведи пожалуйста 3000 (на любой банк), а остальные положи на депозит наш пожалуйста
-  // (10094 (итоговая за мальчиков и девочек) - 3984 (добавлял ранее) - 3к (на карту)
-  {
-    type: 'transfers',
-    date: '2026-03-08T01:26',
-    value: 3110,
-    name: 'Из общака',
-    description: 'За счёт трат на подарки (10094  - 3984 - 3к)',
-    // '10094 (итоговая за мальчиков и девочек) - 3984 (добавлял 23 фев) - 3к (на карту tbank)',
-    family: 'eremeevs',
-    source: {
-      bank: 'sbornitsa',
-      name: 'Общак',
-      message: 'Остаток от 6110 (3к перевел на карту) За подарки на 23 февраля и 8 марта',
-    },
-  },
   /*
   Можешь пожалуйста со всех списать сумму 13000
   (с меня и Наташи с коэффициентом на второго ребёнка).
@@ -2034,6 +2016,23 @@ const entries: Entry[] = [
       'emil.usarov',
       'meera.yuzhakova',
     ],
+  },
+  // Ты мне должен перевести 6110 (10094 - 3984)
+  // Переведи пожалуйста 3000 (на любой банк), а остальные положи на депозит наш пожалуйста
+  // (10094 (итоговая за мальчиков и девочек) - 3984 (добавлял ранее) - 3к (на карту)
+  {
+    type: 'transfers',
+    date: '2026-03-08T01:26',
+    value: 3110,
+    name: 'Из общака',
+    description: 'За счёт трат на подарки (10094  - 3984 - 3к)',
+    // '10094 (итоговая за мальчиков и девочек) - 3984 (добавлял 23 фев) - 3к (на карту tbank)',
+    family: 'eremeevs',
+    source: {
+      bank: 'sbornitsa',
+      name: 'Общак',
+      message: 'Остаток от 6110 (3к перевел на карту) За подарки на 23 февраля и 8 марта',
+    },
   },
   {
     type: 'english',
@@ -2236,7 +2235,7 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
-    date: '2025-02-15T10:43:17', // в метке было 15.02.2026
+    date: '2026-02-15T10:43:17', // в метке было 15.02.2026
     value: 3000,
     name: 'Надежда Ф.',
     family: 'fadeevs',
@@ -2406,6 +2405,17 @@ const entries: Entry[] = [
     ],
   },
   {
+    type: 'transfers',
+    date: '2026-01-16T13:06',
+    value: 10000,
+    name: 'Ксения Д.',
+    family: 'petrovs',
+    source: {
+      bank: 'VTB',
+      name: 'Ксения Д.',
+    },
+  },
+  {
     type: 'english',
     date: '2026-01-16',
     kids: [
@@ -2425,17 +2435,6 @@ const entries: Entry[] = [
     ],
   },
   {
-    type: 'transfers',
-    date: '2026-01-16T13:06',
-    value: 10000,
-    name: 'Ксения Д.',
-    family: 'petrovs',
-    source: {
-      bank: 'VTB',
-      name: 'Ксения Д.',
-    },
-  },
-  {
     type: 'english',
     date: '2026-01-14',
     kids: [
@@ -2453,25 +2452,6 @@ const entries: Entry[] = [
       'emil.usarov',
       'meera.yuzhakova',
     ],
-  },
-  {
-    type: 'english',
-    date: '2025-12-26',
-    kids: [
-      // chernys: left the group
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'agata.gerber',
-      'aellita.leonenko',
-      'igor.marshev',
-      'misha.novitskiy',
-      'varya.petrova',
-      'kirill.skvortsov',
-      'emil.usarov',
-      'meera.yuzhakova',
-    ],
-    half: ['mila.legoshina'],
   },
 
   // Дарим подарки Наташе и Амире.
@@ -2530,6 +2510,25 @@ const entries: Entry[] = [
       bank: 'Tbank',
       name: 'Светлана Е.',
     },
+  },
+  {
+    type: 'english',
+    date: '2025-12-26',
+    kids: [
+      // chernys: left the group
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'agata.gerber',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'varya.petrova',
+      'kirill.skvortsov',
+      'emil.usarov',
+      'meera.yuzhakova',
+    ],
+    half: ['mila.legoshina'],
   },
   {
     type: 'music',
@@ -2671,37 +2670,7 @@ const entries: Entry[] = [
   },
   {
     type: 'gifts',
-    date: '2025-12-20T17:51',
-    value: -7268,
-    name: 'Новогодние расходы',
-    kids: [
-      // chernys: ушла
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'marusya.fadeeva', // была на празднике Маруся
-      'agata.gerber',
-      'emma.kirillova',
-      'mila.legoshina',
-      'aellita.leonenko',
-      'igor.marshev',
-      'anna.novitskaya',
-      'misha.novitskiy',
-      'varya.petrova',
-      'emilia.pimenova',
-      'kirill.skvortsov',
-      'emil.usarov',
-      // yuzhakovs: в Индии
-    ],
-    description: 'Еда для новогоднего квеста (Софья Гербер)',
-    target: {
-      bank: 'Sber',
-      name: 'Софья Г.',
-    },
-  },
-  {
-    type: 'gifts',
-    date: '2026-12-20T17:57', // в метке было 20.12.2025
+    date: '2025-12-20T17:57', // в метке было 20.12.2025
     value: -1700,
     name: 'Новогодние расходы',
     kids: [
@@ -2731,12 +2700,42 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
-    date: '2026-12-20T17:57', // в метке было 20.12.2025
+    date: '2025-12-20T17:57', // в метке было 20.12.2025
     value: 5000,
     name: 'Софья Г.',
     family: 'gerbers',
     source: {
       bank: 'Tbank',
+      name: 'Софья Г.',
+    },
+  },
+  {
+    type: 'gifts',
+    date: '2025-12-20T17:51',
+    value: -7268,
+    name: 'Новогодние расходы',
+    kids: [
+      // chernys: ушла
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'marusya.fadeeva', // была на празднике Маруся
+      'agata.gerber',
+      'emma.kirillova',
+      'mila.legoshina',
+      'aellita.leonenko',
+      'igor.marshev',
+      'anna.novitskaya',
+      'misha.novitskiy',
+      'varya.petrova',
+      'emilia.pimenova',
+      'kirill.skvortsov',
+      'emil.usarov',
+      // yuzhakovs: в Индии
+    ],
+    description: 'Еда для новогоднего квеста (Софья Гербер)',
+    target: {
+      bank: 'Sber',
       name: 'Софья Г.',
     },
   },
@@ -2761,7 +2760,7 @@ const entries: Entry[] = [
   },
   {
     type: 'gifts',
-    date: '2026-12-18T16:15', // в метке было 18.12.2025
+    date: '2025-12-18T16:15', // в метке было 18.12.2025
     value: -13000,
     name: 'Подарок Веронике',
     description: '1к с семьи',
@@ -2830,7 +2829,7 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
-    date: '2026-12-14T14:57', // в метке было 14.12.2025
+    date: '2025-12-14T14:57', // в метке было 14.12.2025
     value: 5000,
     name: 'Ольга С.',
     family: 'skvortsovs',
@@ -2899,7 +2898,7 @@ const entries: Entry[] = [
   },
   {
     type: 'supermarkets',
-    date: '2026-12-08T13:47', // в метке было 08.12.2025
+    date: '2025-12-08T13:47', // в метке было 08.12.2025
     value: -1400,
     name: 'Расходники',
     kids: [
@@ -2993,17 +2992,6 @@ const entries: Entry[] = [
     },
   },
   {
-    type: 'transfers',
-    date: '2025-12-04T10:31',
-    value: 5000,
-    name: 'Мария И.',
-    family: 'usarovs',
-    source: {
-      bank: 'Sber',
-      name: 'Мария И.',
-    },
-  },
-  {
     type: 'music',
     date: '2025-12-04',
     kids: [
@@ -3022,6 +3010,17 @@ const entries: Entry[] = [
       'meera.yuzhakova',
     ],
     half: ['mila.legoshina', 'emil.usarov'],
+  },
+  {
+    type: 'transfers',
+    date: '2025-12-04T10:31',
+    value: 5000,
+    name: 'Мария И.',
+    family: 'usarovs',
+    source: {
+      bank: 'Sber',
+      name: 'Мария И.',
+    },
   },
   {
     type: 'english',
@@ -3836,26 +3835,6 @@ const entries: Entry[] = [
       message: 'За Скворцова Федю (тетради)',
     },
   },
-  {
-    type: 'english',
-    date: '2025-09-18',
-    kids: [
-      'nina.chernaya', // Ходила только Нина
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'agata.gerber',
-      'aellita.leonenko',
-      'igor.marshev',
-      'anna.novitskaya',
-      'misha.novitskiy',
-      'varya.petrova',
-      'kirill.skvortsov',
-      'emil.usarov',
-      'meera.yuzhakova',
-    ],
-    half: ['mila.legoshina'],
-  },
   // Федя (Ольга Скворцова)
   // Ваня (Светлана Еремеева)
   // Вари (Ксения Петрова)
@@ -3890,6 +3869,26 @@ const entries: Entry[] = [
       category: 'Books - МСС 2741',
       name: 'ИП Кривоноженкова А. С.',
     },
+  },
+  {
+    type: 'english',
+    date: '2025-09-18',
+    kids: [
+      'nina.chernaya', // Ходила только Нина
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'agata.gerber',
+      'aellita.leonenko',
+      'igor.marshev',
+      'anna.novitskaya',
+      'misha.novitskiy',
+      'varya.petrova',
+      'kirill.skvortsov',
+      'emil.usarov',
+      'meera.yuzhakova',
+    ],
+    half: ['mila.legoshina'],
   },
 
   // [+] pimenov join the group
@@ -3987,18 +3986,6 @@ const entries: Entry[] = [
     half: ['mila.legoshina'],
   },
   {
-    type: 'transfers',
-    date: '2025-09-09T22:28',
-    value: 10000,
-    name: 'Анастасия М.',
-    family: 'marshevs',
-    description: 'Пополнение кошелька Анастасии Маршевой',
-    source: {
-      bank: 'Tbank',
-      name: 'Анастасия М.',
-    },
-  },
-  {
     type: 'english',
     date: '2025-09-10',
     kids: [
@@ -4017,6 +4004,18 @@ const entries: Entry[] = [
       'meera.yuzhakova',
     ],
     half: ['mila.legoshina'],
+  },
+  {
+    type: 'transfers',
+    date: '2025-09-09T22:28',
+    value: 10000,
+    name: 'Анастасия М.',
+    family: 'marshevs',
+    description: 'Пополнение кошелька Анастасии Маршевой',
+    source: {
+      bank: 'Tbank',
+      name: 'Анастасия М.',
+    },
   },
   {
     type: 'transfers',
@@ -4069,26 +4068,6 @@ const entries: Entry[] = [
       'meera.yuzhakova', // 182
     ],
   },
-  {
-    type: 'english',
-    date: '2025-09-03',
-    kids: [
-      'nina.chernaya', // Ходила только Нина
-      'ivan.eremeev',
-      'vera.eremeeva',
-      'aurora.fadeeva',
-      'agata.gerber',
-      'aellita.leonenko',
-      'igor.marshev',
-      'anna.novitskaya',
-      'misha.novitskiy',
-      'varya.petrova',
-      'kirill.skvortsov',
-      'emil.usarov',
-      'meera.yuzhakova',
-    ],
-    half: ['mila.legoshina'],
-  },
 
   // На сентябрь у нас будет так:
   // Всего детей 14
@@ -4131,6 +4110,26 @@ const entries: Entry[] = [
     },
   },
   {
+    type: 'english',
+    date: '2025-09-03',
+    kids: [
+      'nina.chernaya', // Ходила только Нина
+      'ivan.eremeev',
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'agata.gerber',
+      'aellita.leonenko',
+      'igor.marshev',
+      'anna.novitskaya',
+      'misha.novitskiy',
+      'varya.petrova',
+      'kirill.skvortsov',
+      'emil.usarov',
+      'meera.yuzhakova',
+    ],
+    half: ['mila.legoshina'],
+  },
+  {
     type: 'transfers',
     date: '2025-09-01T15:00',
     value: 10000,
@@ -4157,6 +4156,30 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
+    date: '2025-08-31T15:00',
+    value: 10000,
+    name: 'Анастасия Ч.',
+    family: 'chernys',
+    description: 'Пополнение кошелька Анастасии Черной',
+    source: {
+      bank: 'Sber',
+      name: 'Анастасия Ч.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2025-08-31T14:57',
+    value: 10000,
+    name: 'Дмитрий П.',
+    family: 'petrovs',
+    description: 'Пополнение кошелька Ксении Петровой',
+    source: {
+      bank: 'Gazprombank',
+      name: 'Дмитрий П.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2025-08-31T13:59',
     value: 15000,
     name: 'Наталия Н.',
@@ -4177,30 +4200,6 @@ const entries: Entry[] = [
     source: {
       bank: 'Tbank',
       name: 'Надежда Ф.',
-    },
-  },
-  {
-    type: 'transfers',
-    date: '2025-08-31T14:57',
-    value: 10000,
-    name: 'Дмитрий П.',
-    family: 'petrovs',
-    description: 'Пополнение кошелька Ксении Петровой',
-    source: {
-      bank: 'Gazprombank',
-      name: 'Дмитрий П.',
-    },
-  },
-  {
-    type: 'transfers',
-    date: '2025-08-31T15:00',
-    value: 10000,
-    name: 'Анастасия Ч.',
-    family: 'chernys',
-    description: 'Пополнение кошелька Анастасии Черной',
-    source: {
-      bank: 'Sber',
-      name: 'Анастасия Ч.',
     },
   },
   // 28.08.2025: music
