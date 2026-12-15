@@ -520,7 +520,7 @@ const children: User[] = [
     name: 'Кристина Качалова',
     family: 'kachalovs',
     avatar: '/users/kristina.kachalova.webp',
-    birthdate: new Date(1111, 10, 11),
+    birthdate: new Date(2020, 7, 6), // 06.08.20
     role: 'user',
     tags: new Set(['children', 'daughters']),
   },
