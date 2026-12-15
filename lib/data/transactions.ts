@@ -253,6 +253,22 @@ const entries: Entry[] = [
     },
   },
   {
+    type: 'english',
+    date: '2026-12-03',
+    kids: [
+      'vera.eremeeva',
+      'aurora.fadeeva',
+      'aellita.leonenko',
+      'igor.marshev',
+      'misha.novitskiy',
+      'emma.kirillova',
+      'quoc.anh.tran',
+      'mila.legoshina',
+      // 'meera.yuzhakova',
+      'boris.gurskiy',
+    ],
+  },
+  {
     type: 'transfers',
     date: '2026-12-02T22:34',
     value: +4500,
