@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
+import BalanceGate from '@/components/shared/balance-gate'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { AppHeader } from '@/components/utils/app-header'
 import { fetchTranslations } from '@/components/utils/fetch-translations'
@@ -81,9 +82,11 @@ export default async function FamiliesPage({
                     </Avatar>
                     <div>
                       <p className="text-sm font-medium whitespace-nowrap">{family.name[locale]}</p>
-                      <p className="text-sm font-medium whitespace-nowrap text-gray-400">
-                        {balance.get(family.id) || '🎃'}
-                      </p>
+                      <BalanceGate>
+                        <p className="text-sm font-medium whitespace-nowrap text-gray-400">
+                          {balance.get(family.id) || '🎃'}
+                        </p>
+                      </BalanceGate>
                     </div>
                   </div>
                 </div>
