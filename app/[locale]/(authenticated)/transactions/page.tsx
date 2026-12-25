@@ -5,7 +5,6 @@ import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import Balance from '@/components/shared/balance'
-import BalanceGate from '@/components/shared/balance-gate'
 import { BalanceSkeleton, TransactionsSkeleton } from '@/components/shared/skeletons/transactions'
 import TransactionsList from '@/components/shared/transactions-list'
 import { AppHeader } from '@/components/utils/app-header'
@@ -52,11 +51,9 @@ export default async function TransactionsPage({ params }: Props) {
     <>
       <AppHeader>{t.navigation('transactions')}</AppHeader>
 
-      <BalanceGate>
-        <Suspense fallback={<BalanceSkeleton />}>
-          <Balance familyTransactionsPromise={familyTransactionsPromise} />
-        </Suspense>
-      </BalanceGate>
+      <Suspense fallback={<BalanceSkeleton />}>
+        <Balance familyTransactionsPromise={familyTransactionsPromise} />
+      </Suspense>
 
       <section className="mt-4 flex flex-col gap-4">
         <Suspense fallback={<TransactionsSkeleton />}>

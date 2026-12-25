@@ -82,7 +82,7 @@ export default async function FamiliesPage({
                     </Avatar>
                     <div>
                       <p className="text-sm font-medium whitespace-nowrap">{family.name[locale]}</p>
-                      <BalanceGate>
+                      <BalanceGate familyId={family.id}>
                         <p className="text-sm font-medium whitespace-nowrap text-gray-400">
                           {balance.get(family.id) || '🎃'}
                         </p>
