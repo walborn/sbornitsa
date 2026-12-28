@@ -35,10 +35,10 @@ export const BalanceSkeleton = () => {
   const t = useTranslations('shared')
   return (
     <Card>
-      <CardHeader>
+      <CardHeader className="justify-items-center">
         <CardTitle className="mb-2 capitalize">{t('balance')}</CardTitle>
         <CardDescription className="text-2xl">
-          <div className="h-6 w-20 animate-pulse rounded bg-gray-200 dark:bg-gray-800" />
+          <div className="h-9 w-24 animate-pulse rounded bg-gray-200 dark:bg-gray-800" />
         </CardDescription>
       </CardHeader>
     </Card>

@@ -51,9 +51,12 @@ export default async function UserCard({
         <div className="mb-2 block text-center text-sm font-medium text-foreground">
           {user.name}
         </div>
-        <div className="mb-2 block text-center text-sm font-medium text-muted-foreground">
-          {format(user.birthdate.getTime())}
-        </div>
+        {/* 1900 год — заглушка: дата рождения неизвестна */}
+        {user.birthdate.getFullYear() > 1900 && (
+          <div className="mb-2 block text-center text-sm font-medium text-muted-foreground">
+            {format(user.birthdate.getTime())}
+          </div>
+        )}
       </Card>
 
       {user.family && (
@@ -67,7 +70,9 @@ export default async function UserCard({
 
       {user.contacts && (
         <section className="mx-auto mt-4">
-          <div className="mb-2 block text-center text-xl font-medium text-foreground">Контакты</div>
+          <div className="mb-2 block text-center text-xl font-medium text-foreground capitalize">
+            {t.shared('contacts')}
+          </div>
           <UserContacts value={user.contacts} />
         </section>
       )}

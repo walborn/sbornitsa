@@ -5,7 +5,9 @@ import { notFound } from 'next/navigation'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
+import Balance from '@/components/shared/balance'
 import FamilyCard from '@/components/shared/family-card'
+import { BalanceSkeleton } from '@/components/shared/skeletons/transactions'
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -13,9 +15,11 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from '@/components/ui/breadcrumb'
+import { Button } from '@/components/ui/button'
 import { AppHeader } from '@/components/utils/app-header'
 import { fetchTranslations } from '@/components/utils/fetch-translations'
 import { fetchFamilies, fetchFamilyById } from '@/lib/api'
+import { fetchFamilyTransactions } from '@/lib/api/transactions'
 import type { Family } from '@/lib/schemas'
 import { absoluteUrl } from '@/lib/seo/config'
 import { createMetadata } from '@/lib/seo/metadata'
@@ -54,6 +58,8 @@ export default async function FamilyPage({ params }: Props) {
   setRequestLocale(locale)
 
   const familyPromise = fetchFamilyById(props.id as Family['id'])
+  const familyTransactionsPromise = fetchFamilyTransactions()
+  const family = await familyPromise
 
   const t = await fetchTranslations({
     navigation: 'navigation',
@@ -76,24 +82,41 @@ export default async function FamilyPage({ params }: Props) {
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
-              <BreadcrumbPage>{props.id}</BreadcrumbPage>
+              <BreadcrumbPage>{family?.name[locale as 'ru' | 'en']}</BreadcrumbPage>
             </BreadcrumbItem>
           </BreadcrumbList>
         </Breadcrumb>
       </AppHeader>
-      <Suspense
-        fallback={
-          <div className="animate-pulse space-y-4">
-            <div className="h-40 rounded-lg bg-gray-200" />
-            <div className="h-40 rounded-lg bg-gray-200" />
-          </div>
-        }
-      >
-        <FamilyCard
-          locale={locale}
-          familyPromise={familyPromise}
-        />
-      </Suspense>
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-4">
+        <Suspense
+          fallback={
+            <div className="animate-pulse space-y-4">
+              <div className="h-40 rounded-lg bg-gray-200" />
+              <div className="h-40 rounded-lg bg-gray-200" />
+            </div>
+          }
+        >
+          <FamilyCard
+            locale={locale}
+            familyPromise={familyPromise}
+          />
+        </Suspense>
+
+        <Suspense fallback={<BalanceSkeleton />}>
+          <Balance
+            familyId={props.id}
+            familyTransactionsPromise={familyTransactionsPromise}
+          />
+        </Suspense>
+
+        <Button
+          asChild
+          variant="outline"
+          className="mt-4 self-center"
+        >
+          <Link href={`/${locale}/transactions/${props.id}`}>{t.navigation('transactions')}</Link>
+        </Button>
+      </div>
     </>
   )
 }

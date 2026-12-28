@@ -13,7 +13,7 @@ export default function EventsList({ eventsPromise }: Props) {
   const events = use(eventsPromise)
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="mx-auto flex w-full max-w-2xl flex-col gap-4">
       {Object.values(events).map(({ id, name, categories, description, start, end, icon }) => {
         return (
           <EventCard

@@ -24,11 +24,13 @@ export const TransactionCard = ({ icon, name, description, category, timestamp, 
       />
       <div className="flex-1">
         <div className="text-sm">{name}</div>
-        <div className="text-xs text-gray-500">{description}</div>
-        <div className="pb-2 text-xs text-gray-500">{category}</div>
+        {description !== name && <div className="text-xs text-gray-500">{description}</div>}
+        <div className="text-xs text-gray-500">{category}</div>
         <div className="text-xs text-gray-500">{format(timestamp)}</div>
       </div>
-      <div className={cn('font-normal whitespace-nowrap', value > 0 && 'text-green-500')}>
+      <div
+        className={cn('font-normal whitespace-nowrap tabular-nums', value > 0 && 'text-green-500')}
+      >
         {value > 0 ? `+${value}` : value}
       </div>
     </div>

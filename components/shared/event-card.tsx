@@ -12,6 +12,20 @@ interface Props {
   icon: { src: string; alt: string }
 }
 
+// у большинства событий нет картинки — вместо неё нейтральный кружок
+const EventIcon = ({ src, alt }: Props['icon']) =>
+  src ? (
+    <Image
+      src={src}
+      className="h-8 w-8 flex-none rounded-full bg-gray-200"
+      alt={alt}
+      width={32}
+      height={32}
+    />
+  ) : (
+    <div className="h-8 w-8 flex-none rounded-full bg-muted" />
+  )
+
 // type - whole day, some days, interval
 // interval: { type: 'day', }
 // d
@@ -22,13 +36,7 @@ export const EventCard = ({ name, description, categories, start, end, icon }: P
     const days = (end - start) / (24 * 60 * 60 * 1000)
     return (
       <div className="flex gap-4">
-        <Image
-          src={icon.src}
-          className="h-8 w-8 flex-none rounded-full bg-gray-200"
-          alt={icon.alt}
-          width={32}
-          height={32}
-        />
+        <EventIcon {...icon} />
         <div className="flex-1">
           <div className="text-sm">{name}</div>
           <div className="text-xs text-gray-500">{description}</div>
@@ -42,13 +50,7 @@ export const EventCard = ({ name, description, categories, start, end, icon }: P
   if (end - start < 24 * 60 * 60 * 1000) {
     return (
       <div className="flex gap-4">
-        <Image
-          src={icon.src}
-          className="h-8 w-8 flex-none rounded-full bg-gray-200"
-          alt={icon.alt}
-          width={32}
-          height={32}
-        />
+        <EventIcon {...icon} />
         <div className="flex-1">
           <div className="text-sm">{name}</div>
           <div className="text-xs text-gray-500">{description}</div>
@@ -61,13 +63,7 @@ export const EventCard = ({ name, description, categories, start, end, icon }: P
   }
   return (
     <div className="flex gap-4">
-      <Image
-        src={icon.src}
-        className="h-8 w-8 flex-none rounded-full bg-gray-200"
-        alt={icon.alt}
-        width={32}
-        height={32}
-      />
+      <EventIcon {...icon} />
       <div className="flex-1">
         <div className="text-sm">{name}</div>
         <div className="text-xs text-gray-500">{description}</div>

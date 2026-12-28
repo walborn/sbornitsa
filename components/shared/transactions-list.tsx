@@ -9,7 +9,7 @@ import { useLocale } from 'next-intl'
 
 import { TransactionCard } from '@/components/shared/transaction-card'
 import { Button } from '@/components/ui/button'
-import type { FamilyTransaction, Transaction, TransactionCategory } from '@/lib/schemas'
+import type { Family, FamilyTransaction, Transaction, TransactionCategory } from '@/lib/schemas'
 import { useFamily } from '@/lib/store/auth.store'
 import {
   useFilterHydrated,
@@ -21,15 +21,18 @@ interface Props {
   transactionsPromise: Promise<Record<Transaction['id'], Transaction>>
   familyTransactionsPromise: Promise<FamilyTransaction[]>
   transactionCategoriesPromise: Promise<Record<string, TransactionCategory>>
+  familyId?: Family['id'] // по умолчанию своя семья
 }
 
 export default function TransactionsList({
   transactionsPromise,
   familyTransactionsPromise,
   transactionCategoriesPromise,
+  familyId,
 }: Props) {
   const locale = useLocale()
-  const family = useFamily()
+  const ownId = useFamily()?.id
+  const id = familyId ?? ownId
   const transactions = use(transactionsPromise)
   const familyTransactions = use(familyTransactionsPromise)
   const categories = use(transactionCategoriesPromise)
@@ -39,8 +42,8 @@ export default function TransactionsList({
   const hydrated = useFilterHydrated()
 
   const currentFamilyTransactions = useMemo(
-    () => familyTransactions.filter(({ family: familyId }) => familyId === family?.id),
-    [familyTransactions, family?.id]
+    () => familyTransactions.filter(({ family }) => family === id),
+    [familyTransactions, id]
   )
 
   const categoryTotals = useMemo(() => {
@@ -52,7 +55,7 @@ export default function TransactionsList({
     return totals
   }, [currentFamilyTransactions, transactions])
 
-  if (!(family && hydrated)) return null
+  if (!(id && hydrated)) return null
 
   const handleToggleCategory = (categoryId: string) => {
     toggleCategory(categoryId)
@@ -60,9 +63,10 @@ export default function TransactionsList({
 
   const selectedCategoriesSet = new Set(selectedCategoryIds)
 
-  let values: Transaction[] = familyTransactions
-    .filter(({ family: familyId }) => familyId === family.id)
-    .map(({ transaction, value }) => ({ ...transactions[transaction], value }))
+  let values: Transaction[] = currentFamilyTransactions.map(({ transaction, value }) => ({
+    ...transactions[transaction],
+    value,
+  }))
 
   if (selectedCategoriesSet.size) {
     values = values.filter(t => selectedCategoriesSet.has(t.category))
@@ -70,7 +74,7 @@ export default function TransactionsList({
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="flex flex-wrap gap-2">
+      <div className="flex flex-wrap justify-center gap-1">
         {Object.values(categories).map(category => (
           <Button
             key={category.id}
@@ -86,7 +90,9 @@ export default function TransactionsList({
               height={16}
             />
             {category.name}
-            <div className="ml-2 text-muted-foreground">{categoryTotals[category.id] || 0}</div>
+            <div className="text-muted-foreground tabular-nums">
+              {categoryTotals[category.id] || 0}
+            </div>
           </Button>
         ))}
       </div>

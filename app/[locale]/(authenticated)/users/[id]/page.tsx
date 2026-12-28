@@ -73,17 +73,19 @@ export default async function UserPage({ params }: Props) {
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
-              <BreadcrumbPage>{props.id}</BreadcrumbPage>
+              <BreadcrumbPage>{(await userPromise)?.name}</BreadcrumbPage>
             </BreadcrumbItem>
           </BreadcrumbList>
         </Breadcrumb>
       </AppHeader>
-      <Suspense fallback={<UserCardSkeleton />}>
-        <UserCard
-          locale={locale}
-          userPromise={userPromise}
-        />
-      </Suspense>
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-4">
+        <Suspense fallback={<UserCardSkeleton />}>
+          <UserCard
+            locale={locale}
+            userPromise={userPromise}
+          />
+        </Suspense>
+      </div>
     </>
   )
 }

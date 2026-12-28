@@ -51,19 +51,21 @@ export default async function TransactionsPage({ params }: Props) {
     <>
       <AppHeader>{t.navigation('transactions')}</AppHeader>
 
-      <Suspense fallback={<BalanceSkeleton />}>
-        <Balance familyTransactionsPromise={familyTransactionsPromise} />
-      </Suspense>
-
-      <section className="mt-4 flex flex-col gap-4">
-        <Suspense fallback={<TransactionsSkeleton />}>
-          <TransactionsList
-            transactionsPromise={transactionsPromise}
-            familyTransactionsPromise={familyTransactionsPromise}
-            transactionCategoriesPromise={transactionCategoriesPromise}
-          />
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-4">
+        <Suspense fallback={<BalanceSkeleton />}>
+          <Balance familyTransactionsPromise={familyTransactionsPromise} />
         </Suspense>
-      </section>
+
+        <section className="mt-4 flex flex-col gap-4">
+          <Suspense fallback={<TransactionsSkeleton />}>
+            <TransactionsList
+              transactionsPromise={transactionsPromise}
+              familyTransactionsPromise={familyTransactionsPromise}
+              transactionCategoriesPromise={transactionCategoriesPromise}
+            />
+          </Suspense>
+        </section>
+      </div>
     </>
   )
 }

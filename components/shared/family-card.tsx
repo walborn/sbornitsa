@@ -27,10 +27,10 @@ export default function FamilyCard({ locale, familyPromise }: Props) {
     .filter((child): child is User => child !== undefined)
 
   return (
-    <>
+    <div className="flex flex-wrap items-start justify-center gap-x-12 gap-y-4 py-2">
       {mother && (
-        <section className="mb-10">
-          <div className="mb-4 block text-center text-xl font-medium text-foreground capitalize">
+        <section>
+          <div className="mb-2 block text-center text-sm text-muted-foreground capitalize">
             {t('mother')}
           </div>
           <Link href={`/${locale}/users/${mother.id}`}>
@@ -56,8 +56,8 @@ export default function FamilyCard({ locale, familyPromise }: Props) {
         </section>
       )}
       {father && (
-        <section className="mb-10">
-          <div className="mb-4 block text-center text-xl font-medium text-foreground capitalize">
+        <section>
+          <div className="mb-2 block text-center text-sm text-muted-foreground capitalize">
             {t('father')}
           </div>
 
@@ -83,8 +83,8 @@ export default function FamilyCard({ locale, familyPromise }: Props) {
           </Link>
         </section>
       )}
-      <section className="mb-10">
-        <div className="mb-4 block text-center text-xl font-medium text-foreground capitalize">
+      <section>
+        <div className="mb-2 block text-center text-sm text-muted-foreground capitalize">
           {t('children')}
         </div>
         <div className="mx-auto mb-2 flex items-center justify-center">
@@ -96,7 +96,7 @@ export default function FamilyCard({ locale, familyPromise }: Props) {
                     key={child.id}
                     href={`/${locale}/users/${child.id}`}
                   >
-                    <Avatar>
+                    <Avatar size="lg">
                       <AvatarImage
                         src={child.avatar}
                         alt={`Avatar of ${child.name}`}
@@ -118,6 +118,6 @@ export default function FamilyCard({ locale, familyPromise }: Props) {
           {children.map(child => child.name.split(' ')[0]).join(', ')}
         </div>
       </section>
-    </>
+    </div>
   )
 }

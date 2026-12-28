@@ -3,7 +3,6 @@ import { notFound } from 'next/navigation'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
-import BalanceGate from '@/components/shared/balance-gate'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { AppHeader } from '@/components/utils/app-header'
 import { fetchTranslations } from '@/components/utils/fetch-translations'
@@ -62,17 +61,17 @@ export default async function FamiliesPage({
   return (
     <>
       <AppHeader>{t.navigation('families')}</AppHeader>
-      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {families
           .filter(family => family.id !== 'chernys')
           .map(family => (
             <li key={family.id}>
               <Link href={`/${locale}/families/${family.id}`}>
-                <div className="flex cursor-pointer items-center justify-between">
+                <div className="flex cursor-pointer items-center justify-between rounded-lg p-2 transition-colors hover:bg-muted">
                   <div className="flex items-center gap-2">
                     <Avatar
                       size="lg"
-                      className="mx-auto mb-2"
+                      className="mx-auto"
                     >
                       <AvatarImage
                         src={family.avatar}
@@ -82,11 +81,9 @@ export default async function FamiliesPage({
                     </Avatar>
                     <div>
                       <p className="text-sm font-medium whitespace-nowrap">{family.name[locale]}</p>
-                      <BalanceGate familyId={family.id}>
-                        <p className="text-sm font-medium whitespace-nowrap text-gray-400">
-                          {balance.get(family.id) || '🎃'}
-                        </p>
-                      </BalanceGate>
+                      <p className="text-sm font-medium whitespace-nowrap text-gray-400 tabular-nums">
+                        {balance.get(family.id) || '🎃'}
+                      </p>
                     </div>
                   </div>
                 </div>
