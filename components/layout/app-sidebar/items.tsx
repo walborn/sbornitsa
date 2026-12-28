@@ -3,7 +3,12 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-import { SidebarMenu, SidebarMenuButton, SidebarMenuItem } from '@/components/ui/sidebar'
+import {
+  SidebarMenu,
+  SidebarMenuButton,
+  SidebarMenuItem,
+  useSidebar,
+} from '@/components/ui/sidebar'
 
 export type Item = {
   href: string
@@ -16,6 +21,7 @@ interface Props {
 }
 export function AppSidebarItems({ items, locale }: Props) {
   const pathname = usePathname()
+  const { setOpenMobile } = useSidebar()
 
   return (
     <SidebarMenu>
@@ -29,7 +35,12 @@ export function AppSidebarItems({ items, locale }: Props) {
               asChild
               isActive={isActive}
             >
-              <Link href={href}>{item.children}</Link>
+              <Link
+                href={href}
+                onClick={() => setOpenMobile(false)}
+              >
+                {item.children}
+              </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
         )

@@ -10,10 +10,12 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
+  useSidebar,
 } from '@/components/ui/sidebar'
 
 export function AppSidebarHeader() {
   const locale = useLocale()
+  const { setOpenMobile } = useSidebar()
 
   return (
     <SidebarHeader>
@@ -23,7 +25,10 @@ export function AppSidebarHeader() {
             size="lg"
             asChild
           >
-            <Link href={`/${locale}/profile`}>
+            <Link
+              href={`/${locale}/profile`}
+              onClick={() => setOpenMobile(false)}
+            >
               <div className="flex aspect-square size-8 items-center justify-center rounded-md border bg-sidebar-accent p-2">
                 <Image
                   // className="invert"

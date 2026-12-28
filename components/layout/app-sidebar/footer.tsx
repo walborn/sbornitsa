@@ -17,7 +17,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
 import { Item, ItemContent, ItemDescription, ItemMedia, ItemTitle } from '@/components/ui/item'
-import { SidebarMenuButton } from '@/components/ui/sidebar'
+import { SidebarMenuButton, useSidebar } from '@/components/ui/sidebar'
 import { useAuthStore, useFamily } from '@/lib/store/auth.store'
 
 type Locale = 'ru' | 'en' // может вынести это к другим типам?
@@ -27,8 +27,10 @@ export function AppSidebarFooter() {
   const locale = useLocale() as Locale
   const family = useFamily()
   const logout = useAuthStore(state => state.logout)
+  const { setOpenMobile } = useSidebar()
 
   const handleLogout = () => {
+    setOpenMobile(false)
     logout()
     router.replace(`/${locale}/login`)
   }
@@ -79,7 +81,12 @@ export function AppSidebarFooter() {
         <DropdownMenuSeparator />
         <DropdownMenuGroup>
           <DropdownMenuItem asChild>
-            <Link href={`/${locale}/profile`}>Profile</Link>
+            <Link
+              href={`/${locale}/profile`}
+              onClick={() => setOpenMobile(false)}
+            >
+              Profile
+            </Link>
           </DropdownMenuItem>
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
