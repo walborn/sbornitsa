@@ -15,7 +15,6 @@ import {
   SidebarRail,
 } from '@/components/ui/sidebar'
 import transactionsIcon from '@/public/categories/transactions.svg'
-import treasureIcon from '@/public/categories/treasure.png'
 import familiesIcon from '@/public/categories/tree3.svg'
 import usersIcon from '@/public/categories/users4.svg'
 
@@ -64,22 +63,6 @@ const getItems = (t: (key: string) => string): Item[] => [
           alt="families"
         />
         {t('families')}
-      </>
-    ),
-  },
-  {
-    href: '/stash',
-    stash: true,
-    children: (
-      <>
-        <Image
-          priority
-          src={treasureIcon}
-          width={24}
-          height={24}
-          alt="stash"
-        />
-        {t('stash')}
       </>
     ),
   },

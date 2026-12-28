@@ -29,7 +29,6 @@ type Entry = {
   date: string // '2026-10-08' (занятие в 11:00) или '2026-10-08T17:42:28', время московское
   target?: Transaction['target']
   source?: Transaction['source']
-  stash?: true // наличные положили в кубышку или потратили из неё
 } & (
   | ({ type: 'english'; value?: number } & Shares)
   | ({
@@ -42,15 +41,6 @@ type Entry = {
   | ({ type: 'gifts'; name: string; description: string; value?: number } & Shares)
   | ({ type: 'supermarkets' | 'events'; name: string; description: string; value: number } & Shares)
   | { type: 'transfers'; name: string; value: number; family: Family['id']; description?: string }
-  // сняли с карты и положили в кубышку: балансы семей не меняются
-  | {
-      type: 'transfers'
-      name: string
-      value: number
-      description: string
-      family?: undefined
-      stash: true
-    }
 )
 
 const lessons = {
@@ -97,7 +87,6 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
       return { value, ...entry, families }
     }
     case 'transfers':
-      if (!entry.family) return { ...entry, families: {} }
       return {
         description: `Пополнение кошелька: ${entry.family}`,
         ...entry,
@@ -109,19 +98,9 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
 }
 
 const entries: Entry[] = [
-  // Мимо кассы - нужно тоже добавить, но когда дождуть от Светы разъяснений
-  // Итого в казне сейчас 31789
-  // Они получились из
-  // 11000 остаток после выданных Веронике наличных
-  // 10789 Полина перевела
-  // 5000 Оля Кириллова
-  // 5000 Надя Фадеева
-  //  (плюс 28000 которые я из твоих 39000 уже отдала Веронике за Деда, английский 5 занятий и 3000 ей)
-
   {
     type: 'english',
     date: '2027-01-14',
-    stash: true,
     kids: [
       'vera.eremeeva',
       'aurora.fadeeva',
@@ -132,13 +111,12 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       // 'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
     type: 'english',
     date: '2027-01-12',
-    stash: true,
     kids: [
       'vera.eremeeva',
       'aurora.fadeeva',
@@ -155,7 +133,6 @@ const entries: Entry[] = [
   {
     type: 'english',
     date: '2026-12-29',
-    stash: true,
     kids: [
       'vera.eremeeva',
       'aurora.fadeeva',
@@ -186,7 +163,6 @@ const entries: Entry[] = [
     name: 'Подарок Наташе',
     description: 'Подарок Наташе',
     value: -5000,
-    stash: true,
     // все по 500
     families: {
       gurskys: 500,
@@ -207,7 +183,6 @@ const entries: Entry[] = [
     name: 'Подарки Веронике',
     description: 'Подарки Веронике',
     value: -15000,
-    stash: true,
     // веса равны суммам с семей
     families: {
       gerbers: 1500,
@@ -231,7 +206,6 @@ const entries: Entry[] = [
     name: 'Дед Мороз',
     description: 'Дед Мороз на новогодний праздник',
     value: -15000,
-    stash: true,
     kids: [
       'agata.gerber',
       'boris.gurskiy',
@@ -257,7 +231,6 @@ const entries: Entry[] = [
     name: 'Хычины',
     description: 'Хычины',
     value: -8005,
-    stash: true,
     kids: [
       'agata.gerber',
       'boris.gurskiy',
@@ -283,7 +256,6 @@ const entries: Entry[] = [
     name: 'Еда',
     description: 'Еда, покупала Вероника',
     value: -4500,
-    stash: true,
     kids: [
       'agata.gerber',
       'boris.gurskiy',
@@ -341,7 +313,6 @@ const entries: Entry[] = [
     date: '2026-12-25',
     value: 5000,
     name: 'Мария Легошина',
-    stash: true,
     family: 'legoshins',
     source: {
       bank: 'cash',
@@ -353,7 +324,6 @@ const entries: Entry[] = [
     date: '2026-12-25',
     value: 5000,
     name: 'Евгения Т.',
-    stash: true,
     family: 'tumanyans',
     source: {
       bank: 'cash',
@@ -365,7 +335,6 @@ const entries: Entry[] = [
     date: '2026-12-24',
     value: 10789,
     name: 'Полина С.',
-    stash: true,
     family: 'leonenkos',
     source: {
       bank: 'cash',
@@ -375,7 +344,6 @@ const entries: Entry[] = [
   {
     type: 'english',
     date: '2026-12-24',
-    stash: true,
     kids: [
       'vera.eremeeva',
       'aurora.fadeeva',
@@ -386,13 +354,12 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       // 'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
     type: 'english',
     date: '2026-12-22',
-    stash: true,
     kids: [
       'vera.eremeeva',
       'aurora.fadeeva',
@@ -419,7 +386,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       // 'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -427,7 +394,6 @@ const entries: Entry[] = [
     date: '2026-12-15T20:30',
     value: 5_000,
     name: 'Надежда Ф.',
-    stash: true,
     family: 'fadeevs',
     source: {
       bank: 'cash',
@@ -439,20 +405,11 @@ const entries: Entry[] = [
     date: '2026-12-15T20:30',
     value: 5_000,
     name: 'Ольга К.',
-    stash: true,
     family: 'kirillovs',
     source: {
       bank: 'cash',
       name: 'Ольга К.',
     },
-  },
-  {
-    type: 'transfers',
-    date: '2026-12-15T20:00',
-    value: 39_000,
-    name: 'Начальный остаток',
-    description: 'Наличные у Вероники в садике',
-    stash: true,
   },
   {
     type: 'english',
@@ -475,7 +432,6 @@ const entries: Entry[] = [
     type: 'supermarkets',
     date: '2026-12-14T10:00:00',
     value: -3000,
-    stash: true,
     name: 'Канцелярия и конструктор',
     description: 'Вероника разное покупала для занятий и конструктор детям',
     kids: [
@@ -541,7 +497,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       // 'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -622,7 +578,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       // 'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -698,7 +654,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -730,7 +686,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -762,7 +718,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -831,7 +787,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       'meera.yuzhakova',
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -859,7 +815,7 @@ const entries: Entry[] = [
       'quoc.anh.tran',
       'mila.legoshina',
       'meera.yuzhakova', // вместо вторника
-      'boris.gurskiy',
+      // 'boris.gurskiy',
     ],
   },
   {
@@ -4625,10 +4581,6 @@ export const transactions: Transaction[] = entries.map(entry => {
     source: transaction.source,
   }
 })
-
-// Кубышка — наличные сборницы у Вероники в садике. Это те же общие деньги, только не на карте:
-// взнос или трата наличными меняют и кубышку, и балансы семей, а снятие с карты — только кубышку.
-export const stashTransactions = transactions.filter((_, index) => entries[index].stash)
 
 export const familyTransactions: FamilyTransaction[] = []
 

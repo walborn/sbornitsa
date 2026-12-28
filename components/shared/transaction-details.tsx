@@ -147,66 +147,64 @@ export default async function TransactionDetails({ locale, transaction, shares }
         </dl>
       </Card>
 
-      {shares.length > 0 && (
-        <section className="mt-4">
-          <div className="mb-2 text-xl font-medium text-foreground capitalize">
-            {t.transaction('distribution')}
-          </div>
-          <ul className="flex flex-col gap-4">
-            {shares.map(({ family: familyId, value }) => {
-              const family = families[familyId]
-              const kids = (transaction.kids ?? [])
-                .filter(kid => family.children.includes(kid))
-                .map(getUserById)
-                .filter((kid): kid is User => kid !== undefined)
+      <section className="mt-4">
+        <div className="mb-2 text-xl font-medium text-foreground capitalize">
+          {t.transaction('distribution')}
+        </div>
+        <ul className="flex flex-col gap-4">
+          {shares.map(({ family: familyId, value }) => {
+            const family = families[familyId]
+            const kids = (transaction.kids ?? [])
+              .filter(kid => family.children.includes(kid))
+              .map(getUserById)
+              .filter((kid): kid is User => kid !== undefined)
 
-              return (
-                <li
-                  key={family.id}
-                  className="flex gap-4"
-                >
-                  <Link href={`/${locale}/families/${family.id}`}>
-                    <Avatar>
-                      <AvatarImage
-                        src={family.avatar}
-                        alt={`Avatar of ${family.id}`}
-                      />
-                      <AvatarFallback>{family.name[locale][0].toUpperCase()}</AvatarFallback>
-                    </Avatar>
+            return (
+              <li
+                key={family.id}
+                className="flex gap-4"
+              >
+                <Link href={`/${locale}/families/${family.id}`}>
+                  <Avatar>
+                    <AvatarImage
+                      src={family.avatar}
+                      alt={`Avatar of ${family.id}`}
+                    />
+                    <AvatarFallback>{family.name[locale][0].toUpperCase()}</AvatarFallback>
+                  </Avatar>
+                </Link>
+                <div className="flex flex-1 flex-col gap-2">
+                  <Link
+                    href={`/${locale}/families/${family.id}`}
+                    className="text-sm hover:underline"
+                  >
+                    {family.name[locale]}
                   </Link>
-                  <div className="flex flex-1 flex-col gap-2">
-                    <Link
-                      href={`/${locale}/families/${family.id}`}
-                      className="text-sm hover:underline"
-                    >
-                      {family.name[locale]}
-                    </Link>
-                    {kids.length > 0 && (
-                      <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs">
-                        {kids.map(kid => (
-                          <UserLink
-                            key={kid.id}
-                            locale={locale}
-                            user={kid}
-                          />
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                  <div className="text-right">
-                    <div className={cn('whitespace-nowrap', value > 0 && 'text-green-500')}>
-                      {value > 0 ? `+${value}` : value}
+                  {kids.length > 0 && (
+                    <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                      {kids.map(kid => (
+                        <UserLink
+                          key={kid.id}
+                          locale={locale}
+                          user={kid}
+                        />
+                      ))}
                     </div>
-                    <div className="text-xs whitespace-nowrap text-muted-foreground">
-                      {t.transaction('weight')} {transaction.families[familyId]}
-                    </div>
+                  )}
+                </div>
+                <div className="text-right">
+                  <div className={cn('whitespace-nowrap', value > 0 && 'text-green-500')}>
+                    {value > 0 ? `+${value}` : value}
                   </div>
-                </li>
-              )
-            })}
-          </ul>
-        </section>
-      )}
+                  <div className="text-xs whitespace-nowrap text-muted-foreground">
+                    {t.transaction('weight')} {transaction.families[familyId]}
+                  </div>
+                </div>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
     </>
   )
 }
