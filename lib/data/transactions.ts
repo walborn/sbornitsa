@@ -135,6 +135,29 @@ const entries: Entry[] = [
     ],
   },
   {
+    type: 'transfers',
+    date: '2026-12-29T11:08:10',
+    value: 713,
+    name: 'Мария Л.',
+    family: 'legoshins',
+    source: {
+      bank: 'tbank',
+      name: 'Мария Л.',
+      message: 'Орг сборы для садика',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-29T11:07:53',
+    value: 1689,
+    name: 'Софья Г.',
+    family: 'gerbers',
+    source: {
+      bank: 'Sovcombank',
+      name: 'Софья Г.',
+    },
+  },
+  {
     type: 'english',
     date: '2026-12-29',
     kids: [
@@ -149,6 +172,18 @@ const entries: Entry[] = [
       'meera.yuzhakova',
       'boris.gurskiy',
     ],
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-29T10:27',
+    value: 4415,
+    name: 'Наталья Н.',
+    family: 'novitskys',
+    source: {
+      bank: 'tbank',
+      name: 'Наталья Н.',
+      message: 'Новицкие, сбор на общественные нужды',
+    },
   },
   {
     type: 'transfers',
