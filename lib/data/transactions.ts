@@ -11,6 +11,10 @@ const familyOf = new Map(
   )
 )
 
+const familyName = new Map(
+  (familiesData as Family[]).map(family => [family.id, family.name.ru] as const)
+)
+
 // вес семьи по числу её детей в транзакции
 const splits = {
   fade: (kids: number) => kids + 1, // 2, 3, 4, 5
@@ -88,7 +92,7 @@ const expand = (entry: Entry): Omit<Transaction, 'id' | 'timestamp' | 'category'
     }
     case 'transfers':
       return {
-        description: `Пополнение кошелька: ${entry.family}`,
+        description: `Пополнение кошелька: ${familyName.get(entry.family)}`,
         ...entry,
         families: { [entry.family]: 1 },
       }
