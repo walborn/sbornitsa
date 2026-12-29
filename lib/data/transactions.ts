@@ -136,6 +136,30 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
+    date: '2026-12-29T13:14:15',
+    value: -2622,
+    name: 'Тхи Шанг Л.',
+    family: 'trans',
+    description: 'Возврат с баланса сборницы',
+    target: {
+      bank: 'Alfa',
+      name: 'Тхи Шанг Л.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-29T13:09:38',
+    value: -2295,
+    name: 'Ольга К.',
+    family: 'kirillovs',
+    description: 'Возврат с баланса сборницы',
+    target: {
+      bank: 'sber',
+      name: 'Ольга К.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2026-12-29T12:46:33',
     value: -2369,
     name: 'Светлана Е.',
