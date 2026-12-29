@@ -98,6 +98,26 @@ exports[`транзакции и доли семей 1`] = `
   },
   {
     "category": "transfers",
+    "date": "2026-12-29T10:35:58.000Z",
+    "description": "Пополнение кошелька: Фадеевы",
+    "kids": undefined,
+    "name": "Надежда Ф.",
+    "shares": {
+      "fadeevs": 4040,
+    },
+    "source": {
+      "bank": "tbank",
+      "name": "Надежда Ф.",
+    },
+    "target": undefined,
+    "teacher": undefined,
+    "value": 4040,
+    "weights": {
+      "fadeevs": 1,
+    },
+  },
+  {
+    "category": "transfers",
     "date": "2026-12-29T10:14:15.000Z",
     "description": "Возврат с баланса сборницы",
     "kids": undefined,
@@ -10454,7 +10474,7 @@ exports[`балансы семей 1`] = `
 {
   "chernys": -1189,
   "eremeevs": 0,
-  "fadeevs": -4040,
+  "fadeevs": 0,
   "gerbers": 0,
   "gurskys": 2897,
   "kachalovs": 781,
