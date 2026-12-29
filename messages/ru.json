@@ -2,6 +2,7 @@
   "navigation": {
     "profile": "Профиль",
     "transactions": "Транзакции",
+    "myTransactions": "Мои транзакции",
     "allTransactions": "Все транзакции",
     "users": "Пользователи",
     "families": "Семьи",

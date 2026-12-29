@@ -23,7 +23,7 @@ export function AppSidebarItems({ items, locale }: Props) {
   const pathname = usePathname()
   const { setOpenMobile } = useSidebar()
 
-  // из подходящих пунктов активен самый длинный: на /transactions/all не горит /transactions
+  // из подходящих пунктов активен самый длинный: на /transactions/my не горит /transactions
   const activeHref = items
     .map(item => item.href)
     .filter(href => `${pathname}/`.startsWith(`/${locale}${href}/`))

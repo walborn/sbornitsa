@@ -120,7 +120,7 @@ export default async function TransactionPage({ params }: Props) {
         <Breadcrumb>
           <BreadcrumbList>
             <BreadcrumbItem>
-              <Link href={`/${locale}/transactions`}>{t.navigation('transactions')}</Link>
+              <Link href={`/${locale}/transactions`}>{t.navigation('allTransactions')}</Link>
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>

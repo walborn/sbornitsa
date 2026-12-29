@@ -2,6 +2,7 @@
   "navigation": {
     "profile": "Profile",
     "transactions": "Transactions",
+    "myTransactions": "My transactions",
     "allTransactions": "All transactions",
     "users": "Users",
     "families": "Families",

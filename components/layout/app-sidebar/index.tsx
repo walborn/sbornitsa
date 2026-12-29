@@ -14,8 +14,8 @@ import {
   SidebarMenuItem,
   SidebarRail,
 } from '@/components/ui/sidebar'
-import transactionsIcon from '@/public/categories/transactions.svg'
-import allTransactionsIcon from '@/public/categories/transactions2.svg'
+import transactionsIcon from '@/public/categories/jew.png'
+import allTransactionsIcon from '@/public/categories/transactions.svg'
 import familiesIcon from '@/public/categories/tree3.svg'
 import usersIcon from '@/public/categories/users4.svg'
 
@@ -23,7 +23,7 @@ import { AppSidebarFooter } from './footer'
 
 const getItems = (t: (key: string) => string): Item[] => [
   {
-    href: '/transactions',
+    href: '/transactions/my',
     children: (
       <>
         <Image
@@ -31,14 +31,14 @@ const getItems = (t: (key: string) => string): Item[] => [
           src={transactionsIcon}
           width={24}
           height={24}
-          alt="transactions"
+          alt="my transactions"
         />
-        {t('transactions')}
+        {t('myTransactions')}
       </>
     ),
   },
   {
-    href: '/transactions/all',
+    href: '/transactions',
     children: (
       <>
         <Image
