@@ -136,6 +136,29 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
+    date: '2026-12-29T12:46:33',
+    value: -2369,
+    name: 'Светлана Е.',
+    family: 'eremeevs',
+    description: 'Возврат с баланса сборницы',
+    target: {
+      name: 'Светлана Е.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-29T12:40:54',
+    value: -1960,
+    name: 'Денис П.',
+    family: 'petrovs',
+    description: 'Возврат остатка Денису Петрову',
+    target: {
+      bank: 'tbank',
+      name: 'Денис П.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2026-12-29T11:08:10',
     value: 713,
     name: 'Мария Л.',
