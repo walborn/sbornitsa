@@ -149,7 +149,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-28T10:59:02.000Z",
-    "description": "Пополнение кошелька: kirillovs",
+    "description": "Пополнение кошелька: Кирилловы",
     "kids": undefined,
     "name": "Ольга К.",
     "shares": {
@@ -562,7 +562,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-25T08:00:00.000Z",
-    "description": "Пополнение кошелька: legoshins",
+    "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
     "name": "Мария Легошина",
     "shares": {
@@ -582,7 +582,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-25T08:00:00.000Z",
-    "description": "Пополнение кошелька: tumanyans",
+    "description": "Пополнение кошелька: Туманян",
     "kids": undefined,
     "name": "Евгения Т.",
     "shares": {
@@ -602,7 +602,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-24T08:00:00.000Z",
-    "description": "Пополнение кошелька: leonenkos",
+    "description": "Пополнение кошелька: Леоненко",
     "kids": undefined,
     "name": "Полина С.",
     "shares": {
@@ -760,7 +760,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-15T17:30:00.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -780,7 +780,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-15T17:30:00.000Z",
-    "description": "Пополнение кошелька: kirillovs",
+    "description": "Пополнение кошелька: Кирилловы",
     "kids": undefined,
     "name": "Ольга К.",
     "shares": {
@@ -1138,7 +1138,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-03T12:18:00.000Z",
-    "description": "Пополнение кошелька: kachalovs",
+    "description": "Пополнение кошелька: Качаловы",
     "kids": undefined,
     "name": "Наталия Качалова",
     "shares": {
@@ -1202,7 +1202,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-02T19:34:00.000Z",
-    "description": "Пополнение кошелька: legoshins",
+    "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
     "name": "Мария Легошина",
     "shares": {
@@ -1222,7 +1222,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-02T07:45:00.000Z",
-    "description": "Пополнение кошелька: marshevs",
+    "description": "Пополнение кошелька: Маршевы",
     "kids": undefined,
     "name": "Анастасия М.",
     "shares": {
@@ -1242,7 +1242,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-02T07:45:00.000Z",
-    "description": "Пополнение кошелька: trans",
+    "description": "Пополнение кошелька: Чаны",
     "kids": undefined,
     "name": "Тхи Шанг Л.",
     "shares": {
@@ -1262,7 +1262,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-12-02T07:05:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Е.",
     "shares": {
@@ -1763,7 +1763,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-10-22T16:19:44.000Z",
-    "description": "Пополнение кошелька: gurskys",
+    "description": "Пополнение кошелька: Гурские",
     "kids": undefined,
     "name": "Елена Гурская",
     "shares": {
@@ -2254,7 +2254,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-28T13:04:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Е.",
     "shares": {
@@ -2365,7 +2365,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-24T08:26:37.000Z",
-    "description": "Пополнение кошелька: trans",
+    "description": "Пополнение кошелька: Чаны",
     "kids": undefined,
     "name": "Тхи Шанг Л.",
     "shares": {
@@ -2476,7 +2476,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-20T14:42:28.000Z",
-    "description": "Пополнение кошелька: legoshins",
+    "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
     "name": "Мария Легошина",
     "shares": {
@@ -2496,7 +2496,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-18T15:13:00.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -2516,7 +2516,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-18T10:40:06.000Z",
-    "description": "Пополнение кошелька: kirillovs",
+    "description": "Пополнение кошелька: Кирилловы",
     "kids": undefined,
     "name": "Ольга К.",
     "shares": {
@@ -2536,7 +2536,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-14T16:11:00.000Z",
-    "description": "Пополнение кошелька: novitskys",
+    "description": "Пополнение кошелька: Новицкие",
     "kids": undefined,
     "name": "Наталья Н.",
     "shares": {
@@ -2556,7 +2556,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-09-11T08:47:00.000Z",
-    "description": "Пополнение кошелька: leonenkos",
+    "description": "Пополнение кошелька: Леоненко",
     "kids": undefined,
     "name": "Полина С.",
     "shares": {
@@ -2731,7 +2731,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-12T16:18:00.000Z",
-    "description": "Пополнение кошелька: usarovs",
+    "description": "Пополнение кошелька: Усаровы",
     "kids": undefined,
     "name": "Мария И.",
     "shares": {
@@ -2751,7 +2751,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-10T12:00:00.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -2771,7 +2771,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-10T10:29:00.000Z",
-    "description": "Пополнение кошелька: leonenkos",
+    "description": "Пополнение кошелька: Леоненко",
     "kids": undefined,
     "name": "Полина С.",
     "shares": {
@@ -2842,7 +2842,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-10T06:13:00.000Z",
-    "description": "Пополнение кошелька: petrovs",
+    "description": "Пополнение кошелька: Петровы",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -2862,7 +2862,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-10T06:12:07.000Z",
-    "description": "Пополнение кошелька: gerbers",
+    "description": "Пополнение кошелька: Герберы",
     "kids": undefined,
     "name": "Возврат за выпускной",
     "shares": {
@@ -2882,7 +2882,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-09T20:32:00.000Z",
-    "description": "Пополнение кошелька: skvortsovs",
+    "description": "Пополнение кошелька: Скворцовы",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -2902,7 +2902,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-09T19:43:00.000Z",
-    "description": "Пополнение кошелька: kirillovs",
+    "description": "Пополнение кошелька: Кирилловы",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -2922,7 +2922,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-09T04:39:00.000Z",
-    "description": "Пополнение кошелька: novitskys",
+    "description": "Пополнение кошелька: Новицкие",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -2942,7 +2942,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-08T15:41:10.000Z",
-    "description": "Пополнение кошелька: legoshins",
+    "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -2962,7 +2962,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-08T14:52:40.000Z",
-    "description": "Пополнение кошелька: pimenovs",
+    "description": "Пополнение кошелька: Пименовы",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -2982,7 +2982,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-08T14:39:00.000Z",
-    "description": "Пополнение кошелька: skvortsovs",
+    "description": "Пополнение кошелька: Скворцовы",
     "kids": undefined,
     "name": "Перевод на карту",
     "shares": {
@@ -3053,7 +3053,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-06-03T12:40:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Еремеева",
     "shares": {
@@ -3927,7 +3927,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-05-12T07:54:00.000Z",
-    "description": "Пополнение кошелька: petrovs",
+    "description": "Пополнение кошелька: Петровы",
     "kids": undefined,
     "name": "Денис П.",
     "shares": {
@@ -4096,7 +4096,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-05-04T06:00:00.000Z",
-    "description": "Пополнение кошелька: skvortsovs",
+    "description": "Пополнение кошелька: Скворцовы",
     "kids": undefined,
     "name": "Ольга Скворцова",
     "shares": {
@@ -4116,7 +4116,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-05-04T06:00:00.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -4136,7 +4136,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-05-04T06:00:00.000Z",
-    "description": "Пополнение кошелька: gerbers",
+    "description": "Пополнение кошелька: Герберы",
     "kids": undefined,
     "name": "Софья Г.",
     "shares": {
@@ -4156,7 +4156,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-05-02T08:18:00.000Z",
-    "description": "Пополнение кошелька: legoshins",
+    "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
     "name": "Мария Легошина",
     "shares": {
@@ -4176,7 +4176,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-04-29T15:58:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Еремеева",
     "shares": {
@@ -4250,7 +4250,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-04-28T15:12:00.000Z",
-    "description": "Пополнение кошелька: novitskys",
+    "description": "Пополнение кошелька: Новицкие",
     "kids": undefined,
     "name": "Наталья Новицкая",
     "shares": {
@@ -4270,7 +4270,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-04-28T10:35:00.000Z",
-    "description": "Пополнение кошелька: usarovs",
+    "description": "Пополнение кошелька: Усаровы",
     "kids": undefined,
     "name": "Мария Исакова",
     "shares": {
@@ -4962,7 +4962,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-03-16T09:10:00.000Z",
-    "description": "Пополнение кошелька: kirillovs",
+    "description": "Пополнение кошелька: Кирилловы",
     "kids": undefined,
     "name": "Ольга Кириллова",
     "shares": {
@@ -5409,7 +5409,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-02-25T11:05:00.000Z",
-    "description": "Пополнение кошелька: skvortsovs",
+    "description": "Пополнение кошелька: Скворцовы",
     "kids": undefined,
     "name": "Ольга Скворцова",
     "shares": {
@@ -5484,7 +5484,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-02-24T07:00:00.000Z",
-    "description": "Пополнение кошелька: gerbers",
+    "description": "Пополнение кошелька: Герберы",
     "kids": undefined,
     "name": "За счёт трат на масленницу",
     "shares": {
@@ -5729,7 +5729,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-02-15T07:43:17.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -5749,7 +5749,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-02-14T20:43:00.000Z",
-    "description": "Пополнение кошелька: usarovs",
+    "description": "Пополнение кошелька: Усаровы",
     "kids": undefined,
     "name": "Мария Исакова",
     "shares": {
@@ -5877,7 +5877,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-02-04T18:34:00.000Z",
-    "description": "Пополнение кошелька: gerbers",
+    "description": "Пополнение кошелька: Герберы",
     "kids": undefined,
     "name": "Софья Г.",
     "shares": {
@@ -6005,7 +6005,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-01-27T08:45:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Е.",
     "shares": {
@@ -6025,7 +6025,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-01-26T11:05:00.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -6154,7 +6154,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2026-01-16T10:06:00.000Z",
-    "description": "Пополнение кошелька: petrovs",
+    "description": "Пополнение кошелька: Петровы",
     "kids": undefined,
     "name": "Ксения Д.",
     "shares": {
@@ -6563,7 +6563,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-22T20:03:00.000Z",
-    "description": "Пополнение кошелька: legoshins",
+    "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
     "name": "Дмитрий Л.",
     "shares": {
@@ -6759,7 +6759,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-20T14:57:00.000Z",
-    "description": "Пополнение кошелька: gerbers",
+    "description": "Пополнение кошелька: Герберы",
     "kids": undefined,
     "name": "Софья Г.",
     "shares": {
@@ -7064,7 +7064,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-14T11:57:00.000Z",
-    "description": "Пополнение кошелька: skvortsovs",
+    "description": "Пополнение кошелька: Скворцовы",
     "kids": undefined,
     "name": "Ольга С.",
     "shares": {
@@ -7307,7 +7307,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-08T07:30:00.000Z",
-    "description": "Пополнение кошелька: fadeevs",
+    "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
     "name": "Надежда Ф.",
     "shares": {
@@ -7327,7 +7327,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-06T10:35:00.000Z",
-    "description": "Пополнение кошелька: novitskys",
+    "description": "Пополнение кошелька: Новицкие",
     "kids": undefined,
     "name": "Наталья Н.",
     "shares": {
@@ -7347,7 +7347,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-06T10:33:00.000Z",
-    "description": "Пополнение кошелька: marshevs",
+    "description": "Пополнение кошелька: Маршевы",
     "kids": undefined,
     "name": "Анастасия М.",
     "shares": {
@@ -7367,7 +7367,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-05T13:02:00.000Z",
-    "description": "Пополнение кошелька: kirillovs",
+    "description": "Пополнение кошелька: Кирилловы",
     "kids": undefined,
     "name": "Ольга К.",
     "shares": {
@@ -7387,7 +7387,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-05T12:28:00.000Z",
-    "description": "Пополнение кошелька: petrovs",
+    "description": "Пополнение кошелька: Петровы",
     "kids": undefined,
     "name": "Денис П.",
     "shares": {
@@ -7407,7 +7407,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-05T08:55:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Е.",
     "shares": {
@@ -7487,7 +7487,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-12-04T07:31:00.000Z",
-    "description": "Пополнение кошелька: usarovs",
+    "description": "Пополнение кошелька: Усаровы",
     "kids": undefined,
     "name": "Мария И.",
     "shares": {
@@ -9260,7 +9260,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-09-26T11:34:00.000Z",
-    "description": "Пополнение кошелька: gerbers",
+    "description": "Пополнение кошелька: Герберы",
     "kids": undefined,
     "name": "Софья Г.",
     "shares": {
@@ -9521,7 +9521,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-09-18T13:55:00.000Z",
-    "description": "Пополнение кошелька: eremeevs",
+    "description": "Пополнение кошелька: Еремеевы",
     "kids": undefined,
     "name": "Светлана Е.",
     "shares": {
@@ -9542,7 +9542,7 @@ exports[`транзакции и доли семей 1`] = `
   {
     "category": "transfers",
     "date": "2025-09-18T11:57:00.000Z",
-    "description": "Пополнение кошелька: skvortsovs",
+    "description": "Пополнение кошелька: Скворцовы",
     "kids": undefined,
     "name": "Ольга С.",
     "shares": {
