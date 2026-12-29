@@ -98,6 +98,45 @@ exports[`транзакции и доли семей 1`] = `
   },
   {
     "category": "transfers",
+    "date": "2026-12-29T09:46:33.000Z",
+    "description": "Возврат с баланса сборницы",
+    "kids": undefined,
+    "name": "Светлана Е.",
+    "shares": {
+      "eremeevs": -2369,
+    },
+    "source": undefined,
+    "target": {
+      "name": "Светлана Е.",
+    },
+    "teacher": undefined,
+    "value": -2369,
+    "weights": {
+      "eremeevs": 1,
+    },
+  },
+  {
+    "category": "transfers",
+    "date": "2026-12-29T09:40:54.000Z",
+    "description": "Возврат остатка Денису Петрову",
+    "kids": undefined,
+    "name": "Денис П.",
+    "shares": {
+      "petrovs": -1960,
+    },
+    "source": undefined,
+    "target": {
+      "bank": "tbank",
+      "name": "Денис П.",
+    },
+    "teacher": undefined,
+    "value": -1960,
+    "weights": {
+      "petrovs": 1,
+    },
+  },
+  {
+    "category": "transfers",
     "date": "2026-12-29T08:08:10.000Z",
     "description": "Пополнение кошелька: Легошины",
     "kids": undefined,
@@ -10374,7 +10413,7 @@ exports[`транзакции и доли семей 1`] = `
 exports[`балансы семей 1`] = `
 {
   "chernys": -1189,
-  "eremeevs": 2369,
+  "eremeevs": 0,
   "fadeevs": -4040,
   "gerbers": 0,
   "gurskys": 2897,
@@ -10384,7 +10423,7 @@ exports[`балансы семей 1`] = `
   "leonenkos": -2361,
   "marshevs": -5087,
   "novitskys": 0,
-  "petrovs": 1960,
+  "petrovs": 0,
   "pimenovs": 0,
   "skvortsovs": 6063,
   "trans": 2622,
