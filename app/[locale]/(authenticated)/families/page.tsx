@@ -11,6 +11,7 @@ import { fetchFamilyTransactions } from '@/lib/api/transactions'
 import type { Family } from '@/lib/schemas'
 import { absoluteUrl } from '@/lib/seo/config'
 import { createMetadata } from '@/lib/seo/metadata'
+import { cn } from '@/lib/utils'
 
 interface Props {
   params: Promise<{ locale: string }>
@@ -81,8 +82,14 @@ export default async function FamiliesPage({
                     </Avatar>
                     <div>
                       <p className="text-sm font-medium whitespace-nowrap">{family.name[locale]}</p>
-                      <p className="text-sm font-medium whitespace-nowrap text-gray-400 tabular-nums">
-                        {balance.get(family.id) || '🎃'}
+                      <p
+                        className={cn(
+                          'text-sm font-medium whitespace-nowrap tabular-nums',
+                          (balance.get(family.id) ?? 0) > 0 && 'text-green-500',
+                          (balance.get(family.id) ?? 0) < 0 && 'text-red-500'
+                        )}
+                      >
+                        {balance.get(family.id) || '⚪'}
                       </p>
                     </div>
                   </div>
