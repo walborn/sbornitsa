@@ -136,6 +136,17 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
+    date: '2026-12-29T13:35:58',
+    value: 4040,
+    name: 'Надежда Ф.',
+    family: 'fadeevs',
+    source: {
+      bank: 'tbank',
+      name: 'Надежда Ф.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2026-12-29T13:14:15',
     value: -2622,
     name: 'Тхи Шанг Л.',
