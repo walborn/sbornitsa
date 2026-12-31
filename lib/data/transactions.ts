@@ -148,6 +148,18 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
+    date: '2026-12-31T15:18:32',
+    value: -781,
+    name: 'Наталья К.',
+    family: 'kachalovs',
+    description: 'Возврат с баланса сборницы',
+    target: {
+      bank: 'sber',
+      name: 'Наталья К.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2026-12-31T00:33:37',
     value: 5087,
     name: 'Анастасия М.',
