@@ -118,6 +118,26 @@ exports[`транзакции и доли семей 1`] = `
   },
   {
     "category": "transfers",
+    "date": "2026-12-31T12:18:32.000Z",
+    "description": "Возврат с баланса сборницы",
+    "kids": undefined,
+    "name": "Наталья К.",
+    "shares": {
+      "kachalovs": -781,
+    },
+    "source": undefined,
+    "target": {
+      "bank": "sber",
+      "name": "Наталья К.",
+    },
+    "teacher": undefined,
+    "value": -781,
+    "weights": {
+      "kachalovs": 1,
+    },
+  },
+  {
+    "category": "transfers",
     "date": "2026-12-30T21:33:37.000Z",
     "description": "Пополнение кошелька: Маршевы",
     "kids": undefined,
@@ -10537,7 +10557,7 @@ exports[`балансы семей 1`] = `
   "fadeevs": 0,
   "gerbers": 0,
   "gurskys": 2897,
-  "kachalovs": 781,
+  "kachalovs": 0,
   "kirillovs": 0,
   "legoshins": 0,
   "leonenkos": -2361,
