@@ -136,6 +136,40 @@ const entries: Entry[] = [
   },
   {
     type: 'transfers',
+    date: '2026-12-31T20:38:27',
+    value: -6063,
+    name: 'Ольга С.',
+    family: 'skvortsovs',
+    description: 'Возврат с баланса сборницы',
+    target: {
+      bank: 'tbank',
+      name: 'Ольга С.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-31T00:33:37',
+    value: 5087,
+    name: 'Анастасия М.',
+    family: 'marshevs',
+    source: {
+      bank: 'alfabank',
+      name: 'Анастасия М.',
+    },
+  },
+  {
+    type: 'transfers',
+    date: '2026-12-30T23:07:04',
+    value: 1707,
+    name: 'Евгения Т.',
+    family: 'tumanyans',
+    source: {
+      bank: 'sber',
+      name: 'Евгения Т.',
+    },
+  },
+  {
+    type: 'transfers',
     date: '2026-12-29T13:35:58',
     value: 4040,
     name: 'Надежда Ф.',
