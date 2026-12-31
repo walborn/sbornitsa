@@ -98,6 +98,66 @@ exports[`транзакции и доли семей 1`] = `
   },
   {
     "category": "transfers",
+    "date": "2026-12-31T17:38:27.000Z",
+    "description": "Возврат с баланса сборницы",
+    "kids": undefined,
+    "name": "Ольга С.",
+    "shares": {
+      "skvortsovs": -6063,
+    },
+    "source": undefined,
+    "target": {
+      "bank": "tbank",
+      "name": "Ольга С.",
+    },
+    "teacher": undefined,
+    "value": -6063,
+    "weights": {
+      "skvortsovs": 1,
+    },
+  },
+  {
+    "category": "transfers",
+    "date": "2026-12-30T21:33:37.000Z",
+    "description": "Пополнение кошелька: Маршевы",
+    "kids": undefined,
+    "name": "Анастасия М.",
+    "shares": {
+      "marshevs": 5087,
+    },
+    "source": {
+      "bank": "alfabank",
+      "name": "Анастасия М.",
+    },
+    "target": undefined,
+    "teacher": undefined,
+    "value": 5087,
+    "weights": {
+      "marshevs": 1,
+    },
+  },
+  {
+    "category": "transfers",
+    "date": "2026-12-30T20:07:04.000Z",
+    "description": "Пополнение кошелька: Туманян",
+    "kids": undefined,
+    "name": "Евгения Т.",
+    "shares": {
+      "tumanyans": 1707,
+    },
+    "source": {
+      "bank": "sber",
+      "name": "Евгения Т.",
+    },
+    "target": undefined,
+    "teacher": undefined,
+    "value": 1707,
+    "weights": {
+      "tumanyans": 1,
+    },
+  },
+  {
+    "category": "transfers",
     "date": "2026-12-29T10:35:58.000Z",
     "description": "Пополнение кошелька: Фадеевы",
     "kids": undefined,
@@ -10481,13 +10541,13 @@ exports[`балансы семей 1`] = `
   "kirillovs": 0,
   "legoshins": 0,
   "leonenkos": -2361,
-  "marshevs": -5087,
+  "marshevs": 0,
   "novitskys": 0,
   "petrovs": 0,
   "pimenovs": 0,
-  "skvortsovs": 6063,
+  "skvortsovs": 0,
   "trans": 0,
-  "tumanyans": -1707,
+  "tumanyans": 0,
   "usarovs": -952,
   "yuzhakovs": -39095,
 }
